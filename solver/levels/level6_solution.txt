@@ -1,0 +1,12 @@
+# level 6 solution (0 bamboo, 10 clicks, shortest possible), found by breadth-first search
+# == Spread the red block out until it touches all four lamps, then press check answer
+c CL4R4C5
+c CL3R4C4
+c CL3R3C4
+c CL4R4C5
+c CL3R4C5
+c CL2R4C5
+c CL3R3C5
+c CL3R3C6
+c CL4R5C4
+c CL4R5C3

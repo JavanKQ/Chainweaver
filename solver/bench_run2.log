@@ -1,0 +1,6 @@
+case                   solved   bamboo   known  seconds  vs last run
+L1 full                False    None     26     6.4       
+L2 full                False    None     30     3.1       
+L3 from stage 8        False    None     8      482.2     out of time
+L4 purple: touch       True     7        7      36.4      
+L4 purple: free it     False    None     12     118.1     plan needs other colours moved (action 42: click CL5R5C3 moves nothing (or collides))

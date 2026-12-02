@@ -1,0 +1,28 @@
+// Level 3 - bi-plane. Grid A lies flat (row 1 = farthest from the player), grid B stands up.
+// They share one row: A6 = B7 (B's row 7 is written as '*').
+bamboo 49
+grid A flat shared=6
+lr.pkpkpk..ll
+.....o.p.r
+.p...o....
+.....y...y
+l.p..ybk...
+l....ybk...
+.bkoooor...
+.bkr..bn....
+.bk..blbnpkpkpkpk
+r...blbn..r.
+ll..rbny.r.
+grid B vertical shared=7
+####SEA#####
+####.#####
+bnbnl....p..
+bn.lbnoo.p..
+gg..yyy.yy
+....bn...pp
+*
+..bngrbkr...
+.bn.g..oooo
+o..g...r..
+..p.r.g..bn
+..ppy.g..bn

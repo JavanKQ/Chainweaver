@@ -1,0 +1,20 @@
+finding blocks that can never move...
+  dead-block pass: 4 more permanent walls (4 total)
+  4 permanent walls
+red route locked: 42 red actions
+pass with 0 deviation(s) from the cheapest choices...
+  [stage 1] 0 red moves, blocked by g CL5R5C4  (bamboo 14)
+  [stage 2] 1 red moves, blocked by bn CL5R6C4  (bamboo 21)
+  [stage 3] 1 red moves, blocked by pk CL5R7C4  (bamboo 30)
+  [stage 4] 1 red moves, blocked by a CL5R8C4  (bamboo 32)
+  [stage 5] 2 red moves, blocked by o CL3R9C4  (bamboo 35)
+  [stage 6] 4 red moves, blocked by bn CL1R6C4  (bamboo 42)
+  [stage 7] 1 red moves, blocked by p CL1R5C4  (bamboo 42)
+  [stage 8] 2 red moves, blocked by p CL1R3C4  (bamboo 42)
+pass with 1 deviation(s) from the cheapest choices...
+pass with 2 deviation(s) from the cheapest choices...
+pass with 3 deviation(s) from the cheapest choices...
+pass with 4 deviation(s) from the cheapest choices...
+out of time
+explored 730 red-level positions in 720s
+NO PLAN FOUND

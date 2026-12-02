@@ -1,0 +1,15 @@
+// Level 1 - single wall grid. Sea lantern sits past the wall at row 7, with an empty cell (C0) beside it.
+bamboo 26
+grid R
+...........
+.yp.r.r.g..
+.yp...y.g.r
+ooo.bk...gll
+bnbn.pbk..y.o.
+bk..pllbly.oo
+-1|SEA.bk.lp..bly.r.
+bkllr...y.ww
+..l.blblblpkpkpkpk
+bnbn..blww....
+.y..blr.bkblblbl
+.y..blr.bk...

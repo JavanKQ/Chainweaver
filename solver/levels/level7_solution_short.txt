@@ -1,0 +1,21 @@
+# shortened plan (0 bamboo, 19 actions, verified win)
+# == plan
+c CL4R5C4
+c CL3R4C4
+c CL3R3C4
+c CL2R3C4
+c CL2R4C3
+c CL2R3C3
+c CL4R2C6
+c CL3R2C6
+c CL4R2C5
+c CL4R2C6
+c CL2R2C6
+c CL1R3C6
+c CL4R4C4
+c CL4R3C4
+c CL2R2C3
+c CL1R2C4
+c CL3R2C4
+c CL3R2C5
+c CL2R2C5

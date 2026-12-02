@@ -1,0 +1,40 @@
+{
+ "L1 full": {
+  "solved": true,
+  "bamboo": 26,
+  "seconds": 6.2,
+  "mem_mb": 0,
+  "known": 26
+ },
+ "L2 full": {
+  "solved": false,
+  "bamboo": null,
+  "note": "out of time",
+  "seconds": 360.1,
+  "mem_mb": 0,
+  "known": 30
+ },
+ "L3 from stage 8": {
+  "solved": false,
+  "bamboo": null,
+  "note": "out of time",
+  "seconds": 480.0,
+  "mem_mb": 0,
+  "known": 8
+ },
+ "L4 purple: touch": {
+  "solved": true,
+  "bamboo": 7,
+  "seconds": 31.8,
+  "mem_mb": 0,
+  "known": 7
+ },
+ "L4 purple: free it": {
+  "solved": false,
+  "bamboo": null,
+  "note": "out of time",
+  "seconds": 240.2,
+  "mem_mb": 0,
+  "known": 12
+ }
+}

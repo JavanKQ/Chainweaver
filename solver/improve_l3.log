@@ -1,0 +1,149 @@
+plan uses 50 bamboo
+147 windows to try
+  window 0:1  no cheaper version
+  window 1:2  no cheaper version
+  window 2:3  no cheaper version
+  window 3:4  no cheaper version
+  window 4:5  no cheaper version
+  window 5:6  no cheaper version
+  window 6:7  no cheaper version
+  window 7:8  no cheaper version
+  window 8:9  no cheaper version
+  window 9:10  no cheaper version
+  window 10:11  no cheaper version
+  window 11:13  no cheaper version
+  window 13:14  no cheaper version
+  window 14:16  no cheaper version
+  window 16:17  no cheaper version
+  window 17:19  no cheaper version
+  window 19:20  no cheaper version
+  window 20:31  no cheaper version
+  window 31:32  no cheaper version
+  window 32:34  no cheaper version
+  window 34:35  no cheaper version
+  window 35:37  no cheaper version
+  window 37:38  no cheaper version
+  window 38:40  no cheaper version
+  window 40:41  no cheaper version
+  window 41:44  no cheaper version
+  window 44:47  no cheaper version
+  window 47:49  no cheaper version
+  window 49:50  no cheaper version
+  window 50:53  no cheaper version
+  window 53:56  no cheaper version
+  window 56:57  no cheaper version
+  window 57:62  no cheaper version
+  window 62:66  no cheaper version
+  window 66:72  no cheaper version
+  window 72:75  no cheaper version
+  window 75:76  no cheaper version
+  window 76:88  no cheaper version
+  window 88:89  no cheaper version
+  window 89:93  no cheaper version
+  window 93:111  stopped (state cap 200000 reached)
+  window 111:112  no cheaper version
+  window 112:115  no cheaper version
+  window 115:116  no cheaper version
+  window 116:118  no cheaper version
+  window 118:127  no cheaper version
+  window 127:128  no cheaper version
+  window 128:131  no cheaper version
+  window 131:132  no cheaper version
+  window 132:137  no cheaper version
+  window 0:2  no cheaper version
+  window 1:3  no cheaper version
+  window 2:4  no cheaper version
+  window 3:5  no cheaper version
+  window 4:6  no cheaper version
+  window 5:7  no cheaper version
+  window 6:8  no cheaper version
+  window 7:9  no cheaper version
+  window 8:10  no cheaper version
+  window 9:11  no cheaper version
+  window 10:13  no cheaper version
+  window 11:14  no cheaper version
+  window 13:16  no cheaper version
+  window 14:17  no cheaper version
+  window 16:19  no cheaper version
+  window 17:20  no cheaper version
+  window 19:31  no cheaper version
+  window 20:32  no cheaper version
+  window 31:34  no cheaper version
+  window 32:35  no cheaper version
+  window 34:37  no cheaper version
+  window 35:38  no cheaper version
+  window 37:40  no cheaper version
+  window 38:41  no cheaper version
+  window 40:44  no cheaper version
+  window 41:47  no cheaper version
+  window 44:49  no cheaper version
+  window 47:50  no cheaper version
+  window 49:53  no cheaper version
+  window 50:56  no cheaper version
+  window 53:57  no cheaper version
+  window 56:62  no cheaper version
+  window 57:66  no cheaper version
+  window 62:72  no cheaper version
+  window 66:75  no cheaper version
+  window 72:76  no cheaper version
+  window 75:88  stopped (state cap 200000 reached)
+  window 76:89  stopped (state cap 200000 reached)
+  window 88:93  no cheaper version
+  window 89:111  stopped (state cap 200000 reached)
+  window 93:112  stopped (state cap 200000 reached)
+  window 111:115  no cheaper version
+  window 112:116  no cheaper version
+  window 115:118  no cheaper version
+  window 116:127  no cheaper version
+  window 118:128  no cheaper version
+  window 127:131  no cheaper version
+  window 128:132  no cheaper version
+  window 131:137  no cheaper version
+  window 0:3  no cheaper version
+  window 1:4  no cheaper version
+  window 2:5  no cheaper version
+  window 3:6  no cheaper version
+  window 4:7  no cheaper version
+  window 5:8  no cheaper version
+  window 6:9  no cheaper version
+  window 7:10  no cheaper version
+  window 8:11  no cheaper version
+  window 9:13  no cheaper version
+  window 10:14  no cheaper version
+  window 11:16  no cheaper version
+  window 13:17  no cheaper version
+  window 14:19  no cheaper version
+  window 16:20  no cheaper version
+  window 17:31  no cheaper version
+  window 19:32  no cheaper version
+  window 20:34  no cheaper version
+  window 31:35  no cheaper version
+  window 32:37  no cheaper version
+  window 34:38  no cheaper version
+  window 35:40  no cheaper version
+  window 37:41  no cheaper version
+  window 38:44  no cheaper version
+  window 40:47  no cheaper version
+  window 41:49  no cheaper version
+  window 44:50  no cheaper version
+  window 47:53  no cheaper version
+  window 49:56  no cheaper version
+  window 50:57  no cheaper version
+  window 53:62  no cheaper version
+  window 56:66  no cheaper version
+  window 57:72  stopped (state cap 200000 reached)
+  window 62:75  stopped (state cap 200000 reached)
+  window 66:76  no cheaper version
+  window 72:88  stopped (state cap 200000 reached)
+  window 75:89  stopped (state cap 200000 reached)
+  window 76:93  stopped (state cap 200000 reached)
+  window 88:111  stopped (state cap 200000 reached)
+  window 89:112  stopped (state cap 200000 reached)
+  window 93:115  stopped (state cap 200000 reached)
+  window 111:116  no cheaper version
+  window 112:118  no cheaper version
+  window 115:127  no cheaper version
+  window 116:128  no cheaper version
+  window 118:131  no cheaper version
+  window 127:132  no cheaper version
+  window 128:137  no cheaper version

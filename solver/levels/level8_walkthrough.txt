@@ -1,0 +1,84 @@
+levels/level8.txt - walkthrough (0 bamboo)
+
+How to read this: rows are counted from the top (row 1) and columns from the left
+(column 1), the same as the layout you typed in.  "(6 clicks)" means click the end, then click it
+again where it moved to, 6 clicks in all.  A chain slides toward the end you click.  The [...]
+line under each step gives the exact cells (R<row>C<column>) if you need to check one.
+
+PART 1: plan
+  1. Click the bottom end of the 2-long red chain running up-down in column 5: it slides 1 row down, up against the wall.
+       [click R9C5]
+  2. Click the red block on row 9, column 7 - it is a corner where two red chains meet, so both move at once: one left and one down.
+       [click R9C7]
+  3. Click the bottom end of the 2-long red chain running up-down in column 9: it slides 1 row down, up against the wall.
+       [click R9C9]
+  4. Click the right end of the 2-long red chain lying left-right in row 6: it slides 1 column right.
+       [click R6C9]
+  5. Click that same end again - it is now a corner where two red chains meet, so both move at once: one right and one down.
+       [click R6C10]
+  6. Click the bottom end of the red chain you moved in step 2 (2 clicks): it slides 2 rows down, all the way to the bottom.
+       [click R10C7 x2 (to R11C7)]
+  7. Click the top end of the 2-long red chain running up-down in column 7: it slides 1 row up.
+       [click R6C7]
+  8. Click the top end of the same red chain (2 clicks): it slides 2 rows up, all the way to the top.
+       [click R4C7 x2 (to R3C7)]
+  9. Click the top end of the red chain you moved in step 3 (2 clicks): it slides 2 rows up.
+       [click R9C9 x2 (to R8C9)]
+ 10. Click the red block on row 7, column 10 - it is a corner where two red chains meet, so both move at once: one right and one down.
+       [click R7C10]
+ 11. Click the right end of the same red chain: it slides 1 column right, all the way to the right edge.
+       [click R7C11]
+ 12. Click the right end of the red chain you moved in step 2 (3 clicks): it slides 3 columns right.
+       [click R9C6 x3 (to R9C8)]
+ 13. Click the red block on row 8, column 9 - it is a corner where two red chains meet, so both move at once: one left and one up.
+       [click R8C9]
+ 14. Click the top end of the same red chain: it slides 1 row up.
+       [click R7C9]
+ 15. Click the top end of the red chain you moved in step 13: it slides 1 row up.
+       [click R8C8]
+ 16. Click the top end of the red chain you moved in step 14 (2 clicks): it slides 2 rows up, up against the wall.
+       [click R6C9 x2 (to R5C9)]
+ 17. Click the top end of the red chain you moved in step 15: it slides 1 row up.
+       [click R7C8]
+ 18. Click that same end again - it is now a corner where two red chains meet, so both move at once: one right and one up.
+       [click R6C8]
+ 19. Click the right end of the same red chain: it slides 1 column right, up against the wall.
+       [click R5C9]
+ 20. Click the red block on row 6, column 9 - it is a corner where two red chains meet, so both move at once: one right and one down.
+       [click R6C9]
+ 21. Click the bottom end of the same red chain: it slides 1 row down.
+       [click R6C10]
+ 22. Click the red block on row 6, column 9 - it is a corner where two red chains meet, so both move at once: one left and one up.
+       [click R6C9]
+ 23. Click the left end of the red chain you moved in step 21: it slides 1 column left.
+       [click R7C10]
+ 24. Click that same end again - it is now a corner where two red chains meet, so both move at once: one left and one down.
+       [click R7C9]
+ 25. Click the bottom end of the same red chain (2 clicks): it slides 2 rows down, up against the wall.
+       [click R8C9 x2 (to R9C9)]
+ 26. Click the top end of the red chain you moved in step 24: it slides 1 row up.
+       [click R6C8]
+ 27. Click that same end again - it is now a corner where two red chains meet, so both move at once: one left and one up.
+       [click R5C8]
+ 28. Click the left end of the same red chain: it slides 1 column left.
+       [click R5C7]
+ 29. Click the bottom end of the red chain you moved in step 8: it slides 1 row down.
+       [click R3C7]
+ 30. Click the left end of the same red chain: it slides 1 column left.
+       [click R4C7]
+ 31. Click the top end of the red chain you moved in step 29: it slides 1 row up, all the way to the top.
+       [click R3C7]
+ 32. Click the red block on row 5, column 6 - it is a corner where two red chains meet, so both move at once: one left and one down.
+       [click R5C6]
+ 33. Click the left end of the same red chain: it slides 1 column left, up against the wall.
+       [click R5C5]
+ 34. Click the red block on row 6, column 5 - it is a corner where two red chains meet, so both move at once: one left and one down.
+       [click R6C5]
+ 35. Click the red block on row 6, column 4 - it is a corner where two red chains meet, so both move at once: one left and one down.
+       [click R6C4]
+ 36. Click the red block on row 7, column 4 - it is a corner where two red chains meet, so both move at once: one left and one down.
+       [click R7C4]
+ 37. Click the left end of the same red chain: it slides 1 column left, all the way to the left edge.
+       [click R7C3]
+
+Result: WON, 0 bamboo of 0.

@@ -1,0 +1,17 @@
+// Level 8 - flat on the wall, diamond shape, redstone lamps around the border.
+// Rows are 1,3,5,...,13,...,3,1 wide, centred; N| gives the column of a row's first cell.
+bamboo 0
+grid R
+7|LAMP
+6|LAMP.LAMP
+5|LAMP...LAMP
+4|LAMPR.R..LAMP
+3|LAMP......RLAMP
+2|LAMP..R.RRR..LAMP
+1|LAMP.....R.....LAMP
+2|LAMPR.R.R.R.RLAMP
+3|LAMP.R.RRR.LAMP
+4|LAMP.....LAMP
+5|LAMP...LAMP
+6|LAMP.LAMP
+7|LAMP

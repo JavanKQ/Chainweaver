@@ -1,0 +1,6 @@
+case                   solved   bamboo   known  seconds  vs last run
+L1 full                False    None     26     360.4     out of time
+L2 full                False    None     30     360.0     out of time
+L3 from stage 8        False    None     8      480.1     out of time
+L4 purple: touch       True     7        7      26.9      
+L4 purple: free it     False    None     12     240.0     out of time

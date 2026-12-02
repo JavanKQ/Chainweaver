@@ -1,0 +1,24 @@
+# Level 3 forced start (10 bamboo) - played and confirmed in-game
+b A7C2
+b A9C2
+c A9C2
+b A7C3
+b A7C6
+c A7C3
+b A8C6
+b A9C6
+c A8C6
+b A9C7
+b A9C9
+c A9C7
+b A10C9
+b A11C9
+c A10C9
+c A9C9
+c A8C9
+c A7C9
+c A6C9*
+c A5C9
+c A4C9
+c A3C9
+c A9C8

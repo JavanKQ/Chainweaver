@@ -1,0 +1,16 @@
+// Level 2 - single wall grid with walls (#).
+bamboo 32
+grid R
+######SEA####
+######.####
+blbl.blbl#..blbl.
+rrbl..#..bl..
+..blblr#blbl.blbl
+.blbl..#.....
+bl.blbl..blblbl.bl
+####...####
+.rbl...blblbl..
+.blbl.bl#.blblblr
+r.bl..#bl....
+...r.#r.bl..
+blblbl..#bl.blr.

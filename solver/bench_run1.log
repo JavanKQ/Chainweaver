@@ -1,0 +1,34 @@
+case                   solved   bamboo   known  seconds  vs last run
+L1 full                False    None     26     0.3       
+L2 full                False    None     30     3.0       
+Traceback (most recent call last):
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\bench_suite.py", line 95, in <module>
+    main()
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\bench_suite.py", line 79, in main
+    r = run_case(case, a.minutes_scale)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\bench_suite.py", line 36, in run_case
+    plan = d.drive(st, used, [], disc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\driver.py", line 243, in drive
+    r = self.drive(s3, total, plan + added, disc - cost, left)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\driver.py", line 243, in drive
+    r = self.drive(s3, total, plan + added, disc - cost, left)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\driver.py", line 243, in drive
+    r = self.drive(s3, total, plan + added, disc - cost, left)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\driver.py", line 235, in drive
+    for opt in self.children(s, used, acts):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\driver.py", line 179, in children
+    exp = PL.expected_reds(lv, s, route)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\planner.py", line 193, in expected_reds
+    exp.append(frozenset(i for i in range(lv.n) if s[i]))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\planner.py", line 193, in <genexpr>
+    exp.append(frozenset(i for i in range(lv.n) if s[i]))
+                                                   ~^^^
+TypeError: 'NoneType' object is not subscriptable

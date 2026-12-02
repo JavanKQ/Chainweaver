@@ -1,0 +1,39 @@
+finding blocks that can never move...
+  dead-block pass: 4 more permanent walls (4 total)
+  4 permanent walls
+red route locked: 42 red actions
+pass with 0 deviation(s) from the cheapest choices...
+  [stage 1] 0 red moves, blocked by g CL5R5C4  (bamboo 14)
+  [stage 2] 1 red moves, blocked by bn CL5R6C4  (bamboo 21)
+  [stage 3] 1 red moves, blocked by pk CL5R7C4  (bamboo 30)
+  [stage 4] 1 red moves, blocked by a CL5R8C4  (bamboo 32)
+  [stage 5] 2 red moves, blocked by o CL3R9C4  (bamboo 35)
+  [stage 6] 4 red moves, blocked by bn CL1R6C4  (bamboo 43)
+  [stage 7] 1 red moves, blocked by p CL1R5C4  (bamboo 43)
+  [stage 8] 2 red moves, blocked by p CL1R3C4  (bamboo 43)
+pass with 1 deviation(s) from the cheapest choices...
+out of time
+explored 26 red-level positions in 720s
+NO PLAN FOUND
+Tue Dec  1 15:21:54 2026    prof5.out
+
+         918003971 function calls (914587250 primitive calls) in 751.864 seconds
+
+   Ordered by: internal time
+   List reduced from 1652 to 12 due to restriction <12>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+  189/125  117.308    0.621  716.220    5.730 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\macro.py:83(_plan)
+ 31507718   85.127    0.000  261.209    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\hops.py:39(slide)
+ 25415626   81.466    0.000  150.028    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\cw.py:281(click)
+ 42255398   65.094    0.000   78.792    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\cw.py:263(chains_at)
+  6934395   49.553    0.000  191.419    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\hops.py:73(hops_from)
+ 16609742   31.350    0.000   45.579    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\macro.py:215(<lambda>)
+      142   30.758    0.217   31.013    0.218 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\engine.py:349(run_search)
+  3704476   24.303    0.000   77.908    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\macro.py:38(pickups)
+19522684/18490122   23.263    0.000   75.494    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\macro.py:98(entered)
+   776952   23.169    0.000   41.262    0.000 C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\hops.py:20(carriers)
+123554000   21.101    0.000   21.101    0.000 {method 'append' of 'list' objects}
+ 63526619   20.186    0.000   20.188    0.000 {method 'get' of 'dict' objects}
+
+

@@ -1,0 +1,4 @@
+  File "C:\Users\javan.quiroz\OneDrive - COSMOS CORPORATION\Documents\GitHub\Chainweaver\solver\test_regressions.py", line 148
+    @test('clearing prefers options that also free the red's later path (level 1 solves in 26)')
+                                                                                              ^
+SyntaxError: unterminated string literal (detected at line 148)

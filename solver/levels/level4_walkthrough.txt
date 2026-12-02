@@ -1,0 +1,162 @@
+levels/level4.txt - walkthrough (60 bamboo)
+
+How to read this: stand facing the wall.  Columns go left -> right, layers go from the
+top layer down to the bottom layer, and rows go from the row against the wall toward you
+(the front).  "Wall-side end" / "front end" are a chain's ends toward / away from the wall.
+"(6 clicks)" means click the end, then click it again where it moved to, 6 clicks in all.
+A chain slides toward the end you click.  The [...] line under each step gives the exact
+cells (CL<layer>R<row>C<column>; layer 1 = top, row 1 = the wall) if you need to check one.
+
+PART 1: Move 2 purple blocks off the red's path (12 bamboo)  (CL1R3C4 CL1R5C4)   [bamboo used after this part: 12]
+  1. Bamboo 3 of the clump of 6 purple glass on the bottom 2 layers, rows 4-5 from the wall, the left 3 columns: the 2 in the left column and the upper wall-side one in the middle column; and the lone purple glass on the top layer, the 4th row from the wall, the 2nd column from the left; and the lone purple glass on the top layer, the 4th row from the wall, the 4th column from the left. Then click the upper wall-side one in the middle column of the purple clump (6 clicks): it slides 6 columns right, all the way to the right edge.
+       [bamboo CL8R5C1 CL7R5C1 CL1R5C2 CL1R5C4 CL7R5C2; click CL7R5C2 x6 (to CL7R5C7)]
+  2. Bamboo the lone purple glass 1 toward the wall from where that chain's end stopped. Then click it (2 clicks): it slides 2 rows toward the wall, all the way to the wall.
+       [bamboo CL7R4C8; click CL7R4C8 x2 (to CL7R3C8)]
+  3. Bamboo the lone purple glass 1 up from where that chain's end stopped. Then click it (2 clicks): it slides 2 layers up.
+       [bamboo CL6R2C8; click CL6R2C8 x2 (to CL5R2C8)]
+  4. Bamboo the lone purple glass 1 left from where that chain's end stopped. Then click it (3 clicks): it slides 3 columns left.
+       [bamboo CL4R2C7; click CL4R2C7 x3 (to CL4R2C5)]
+  5. Bamboo the lone purple glass 1 down from where that chain's end stopped. Click that same end again - it is now a corner where two purple chains meet, so both move at once: one left and one up.
+       [bamboo CL5R2C4; click CL4R2C4]
+  6. Bamboo the lone purple glass on the 2nd layer from the top, the row against the wall, the 4th column from the left. Then click it: it slides 1 layer up, all the way to the top.
+       [bamboo CL2R2C4; click CL2R2C4]
+  7. Bamboo the lone purple glass 1 toward the front from where that chain's end stopped.
+       [bamboo CL1R3C4]
+  8. Click the right end of the purple chain you moved in step 5 (4 clicks): it slides 4 columns right, all the way to the right edge.
+       [click CL4R2C4 x4 (to CL4R2C7)]
+  9. Click the bottom end of the same purple chain (3 clicks): it slides 3 layers down, all the way to the bottom.
+       [click CL5R2C8 x3 (to CL7R2C8)]
+ 10. Click the front end of the purple chain you moved in step 2 (2 clicks): it slides 2 rows toward the front.
+       [click CL7R3C8 x2 (to CL7R4C8)]
+ 11. Click the left end of the same purple chain (6 clicks): it slides 6 columns left, all the way to the left edge.
+       [click CL7R5C7 x6 (to CL7R5C2)]
+ 12. Click the top end of the same purple chain (6 clicks): it slides 6 layers up, all the way to the top.
+       [click CL7R5C1 x6 (to CL2R5C1)]
+ 13. Click the right end of the same purple chain: it slides 1 column right.
+       [click CL1R5C2]
+ 14. Click the right end of the same purple chain (2 clicks): it slides 2 columns right.
+       [click CL1R5C4 x2 (to CL1R5C5)]
+ 15. Click the front end of the 2-long purple chain running toward the wall on the top layer, the 4th column from the left: it slides 1 row toward the front.
+       [click CL1R3C4]
+ 16. Bamboo the lone purple glass 1 right from where that chain's end stopped. Click that same end again - it is now a corner where two purple chains meet, so both move at once: one left and one toward the front.
+       [bamboo CL1R4C5; click CL1R4C4]
+ 17. Click the left end of the same purple chain: it slides 1 column left.
+       [click CL1R4C3]
+ 18. Click that same end again - it is now a corner where two purple chains meet, so both move at once: one left and one toward the wall.
+       [click CL1R4C2]
+ 19. Click the left end of the purple chain you moved in step 16 (2 clicks): it slides 2 columns left.
+       [click CL1R5C4 x2 (to CL1R5C3)]
+
+PART 2: Move 2 green blocks off the red's path (7 bamboo)  (CL5R5C4 CL6R7C7)   [bamboo used after this part: 19]
+ 20. Bamboo all of the clump of 2 green glass on layers 5-6 from the top, the 3rd row from the front, the 2nd column from the right. Then click the upper one: it slides 1 layer up.
+       [bamboo CL6R7C7 CL5R7C7; click CL5R7C7]
+ 21. Bamboo the lone green glass 1 left from where that chain's end stopped. Then click it (5 clicks): it slides 5 columns left, all the way to the left edge.
+       [bamboo CL4R7C6; click CL4R7C6 x5 (to CL4R7C2)]
+ 22. Bamboo the lone green glass 1 right and 1 toward the wall from where that chain's end stopped. Then click it (4 clicks): it slides 4 rows toward the wall, all the way to the wall.
+       [bamboo CL4R6C2; click CL4R6C2 x4 (to CL4R3C2)]
+ 23. Bamboo the lone green glass 1 right and 1 toward the front from where that chain's end stopped. Then click it: it slides 1 column right.
+       [bamboo CL4R3C3; click CL4R3C3]
+ 24. Bamboo the lone green glass 1 toward the front from where that chain's end stopped. Then click it: it slides 1 row toward the front.
+       [bamboo CL4R4C4; click CL4R4C4]
+ 25. Bamboo 1 of the clump of 2 green glass on the 4th layer from the bottom, the 4th row from the wall, columns 3-4 from the left: the right one. Then click the right one (2 clicks): it slides 2 layers down.
+       [bamboo CL5R5C4; click CL5R5C4 x2 (to CL6R5C4)]
+
+PART 3: Move the green block off the red's path (8 bamboo)  (CL7R2C6)   [bamboo used after this part: 27]
+ 26. Bamboo 2 of the clump of 3 blue glass on layers 6-7 from the top, the 2nd row from the wall, the left 2 columns: the 2 on the lower layer. Then click the right one (2 clicks): it slides 2 columns right.
+       [bamboo CL7R3C1 CL7R3C2; click CL7R3C2 x2 (to CL7R3C3)]
+ 27. Click the purple block on the top layer, the 4th row from the wall, the 2nd column from the left - it is a corner where two purple chains meet, so both move at once: one left and one toward the front.
+       [click CL1R5C2]
+ 28. Bamboo the lone purple glass on the 2nd layer from the bottom, the 4th row from the front, the 2nd column from the left. Then click the wall-side end of that new chain (2 clicks): it slides 2 rows toward the wall.
+       [bamboo CL7R6C2; click CL7R5C2 x2 (to CL7R4C2)]
+ 29. Bamboo the lone purple glass 1 up and 1 toward the front from where that chain's end stopped. Then click it (5 clicks): it slides 5 layers up, all the way to the top.
+       [bamboo CL6R4C2; click CL6R4C2 x5 (to CL2R4C2)]
+ 30. Click the right end of the same purple chain: it slides 1 column right.
+       [click CL1R4C2]
+ 31. Bamboo the lone purple glass on the 2nd layer from the bottom, the row against the wall, the 2nd column from the left. Then click the front end of that new chain: it slides 1 row toward the front.
+       [bamboo CL7R2C2; click CL7R3C2]
+ 32. Bamboo the lone green glass on the 3rd layer from the top, the row against the wall, the 2nd column from the left. Then click the bottom end of that new chain (3 clicks): it slides 3 layers down.
+       [bamboo CL3R2C2; click CL4R2C2 x3 (to CL6R2C2)]
+ 33. Bamboo the lone green glass 1 right from where that chain's end stopped. Then click it (2 clicks): it slides 2 columns right.
+       [bamboo CL7R2C3; click CL7R2C3 x2 (to CL7R2C4)]
+ 34. Bamboo the lone green glass 1 right from where that chain's end stopped. Then click it (2 clicks): it slides 2 columns right, all the way to the right edge.
+       [bamboo CL7R2C6; click CL7R2C6 x2 (to CL7R2C7)]
+
+PART 4: Move 2 brown blocks off the red's path (8 bamboo)  (CL1R6C4 CL5R6C4)   [bamboo used after this part: 35]
+ 35. Click the front end of the purple chain you moved in step 31: it slides 1 row toward the front.
+       [click CL7R4C2]
+ 36. Click the left end of the blue chain you moved in step 26 (2 clicks): it slides 2 columns left, all the way to the left edge.
+       [click CL7R3C3 x2 (to CL7R3C2)]
+ 37. Bamboo the lone blue glass 1 up from where that chain's end stopped. Then click it (4 clicks): it slides 4 layers up.
+       [bamboo CL6R3C1; click CL6R3C1 x4 (to CL3R3C1)]
+ 38. Bamboo the lone blue glass 1 down and 1 toward the front from where that chain's end stopped. Then click it (2 clicks): it slides 2 rows toward the front.
+       [bamboo CL3R4C1; click CL3R4C1 x2 (to CL3R5C1)]
+ 39. Bamboo the lone blue glass 1 down from where that chain's end stopped. Then click it (2 clicks): it slides 2 layers down.
+       [bamboo CL4R6C1; click CL4R6C1 x2 (to CL5R6C1)]
+ 40. Bamboo the lone blue glass 1 right from where that chain's end stopped. Then click it: it slides 1 column right.
+       [bamboo CL6R6C2; click CL6R6C2]
+ 41. Bamboo the lone blue glass 1 right from where that chain's end stopped. Then click it (2 clicks): it slides 2 columns right.
+       [bamboo CL6R6C4; click CL6R6C4 x2 (to CL6R6C5)]
+ 42. Bamboo 2 of the clump of 5 brown glass on the top 5 layers, the 4th row from the front, the 4th column from the left: the top one and the bottom one. Then click the bottom one (2 clicks): it slides 2 layers down.
+       [bamboo CL5R6C4 CL1R6C4; click CL5R6C4 x2 (to CL6R6C4)]
+ 43. Bamboo 1 of the clump of 3 brown glass on layers 4-6 from the top, the 4th row from the front, the 4th column from the left: the middle one. Then click the top end of that new chain: it slides 1 layer up.
+       [bamboo CL5R6C4; click CL3R6C4]
+
+PART 5: Move the orange block off the red's path (7 bamboo)  (CL3R9C4)   [bamboo used after this part: 42]
+ 44. Bamboo the lone brown glass on the 3rd layer from the top, the 4th row from the front, the 4th column from the left. Then click the bottom end of that new chain: it slides 1 layer down.
+       [bamboo CL3R6C4; click CL4R6C4]
+ 45. Click the bottom end of the same brown chain: it slides 1 layer down, all the way to the bottom.
+       [click CL7R6C4]
+ 46. Bamboo 2 of the clump of 3 orange glass on layers 4-5 from the top, rows 4-5 from the wall, the right edge: the 2 in the front row. Then click the upper one (2 clicks): it slides 2 layers up.
+       [bamboo CL5R6C8 CL4R6C8; click CL4R6C8 x2 (to CL3R6C8)]
+ 47. Bamboo the lone orange glass 1 down and 1 left from where that chain's end stopped. Then click it (6 clicks): it slides 6 columns left, all the way to the left edge.
+       [bamboo CL3R6C7; click CL3R6C7 x6 (to CL3R6C2)]
+ 48. Bamboo the lone orange glass 1 toward the front from where that chain's end stopped. Then click it (2 clicks): it slides 2 rows toward the front, all the way to the front.
+       [bamboo CL3R7C1; click CL3R7C1 x2 (to CL3R8C1)]
+ 49. Bamboo the lone orange glass 1 right from where that chain's end stopped. Then click it: it slides 1 column right.
+       [bamboo CL3R9C2; click CL3R9C2]
+ 50. Bamboo the lone orange glass 1 right from where that chain's end stopped. Then click it (2 clicks): it slides 2 columns right.
+       [bamboo CL3R9C4; click CL3R9C4 x2 (to CL3R9C5)]
+
+PART 6: Move the blue block off the red's path (3 bamboo)  (CL3R3C7)   [bamboo used after this part: 45]
+ 51. Bamboo the lone blue glass on the 3rd layer from the bottom, the 4th row from the wall, the 3rd column from the right. Then click it (2 clicks): it slides 2 rows toward the wall.
+       [bamboo CL6R5C6; click CL6R5C6 x2 (to CL6R4C6)]
+ 52. Bamboo the lone blue glass 1 up from where that chain's end stopped. Then click it (3 clicks): it slides 3 layers up.
+       [bamboo CL5R3C6; click CL5R3C6 x3 (to CL3R3C6)]
+ 53. Bamboo the lone blue glass 1 down and 1 right from where that chain's end stopped. Click the blue block on the 3rd layer from the top, the 2nd row from the wall, the 3rd column from the right - it is a corner where two blue chains meet, so both move at once: one left and one down.
+       [bamboo CL3R3C7; click CL3R3C6]
+
+PART 7: Move the pink block off the red's path (2 bamboo)  (CL5R7C4)   [bamboo used after this part: 47]
+ 54. Bamboo 2 of the clump of 5 pink glass on the 4th layer from the bottom, the 3rd row from the front, columns 2-6 from the left: the leftmost one and the 3rd-from-left one. Then click the leftmost one: it slides 1 column left, all the way to the left edge.
+       [bamboo CL5R7C2 CL5R7C4; click CL5R7C2]
+
+PART 8: Move the aqua block off the red's path (2 bamboo)  (CL5R8C4)   [bamboo used after this part: 49]
+ 55. Bamboo 2 of the clump of 6 aqua glass on layers 2-7 from the top, the 2nd row from the front, the 4th column from the left: the 4th-from-top one and the bottom one. Then click the bottom one: it slides 1 layer down, all the way to the bottom.
+       [bamboo CL7R8C4 CL5R8C4; click CL7R8C4]
+
+PART 9: Walk the red along its path (11 bamboo)   [bamboo used after this part: 60]
+ 56. Bamboo all of the clump of 2 red glass on the 4th layer from the bottom, rows 2-3 from the wall, the 4th column from the left. Then click the front one (5 clicks): it slides 5 rows toward the front, all the way to the front.
+       [bamboo CL5R3C4 CL5R4C4; click CL5R4C4 x5 (to CL5R8C4)]
+ 57. Bamboo the lone red glass 1 up from where that chain's end stopped. Then click it (3 clicks): it slides 3 layers up, all the way to the top.
+       [bamboo CL4R9C4; click CL4R9C4 x3 (to CL2R9C4)]
+ 58. Bamboo the lone red glass 1 toward the wall from where that chain's end stopped. Then click it (5 clicks): it slides 5 rows toward the wall.
+       [bamboo CL1R8C4; click CL1R8C4 x5 (to CL1R4C4)]
+ 59. Bamboo the lone red glass 1 right from where that chain's end stopped. Then click it (2 clicks): it slides 2 columns right.
+       [bamboo CL1R3C5; click CL1R3C5 x2 (to CL1R3C6)]
+ 60. Bamboo the lone red glass 1 down from where that chain's end stopped. Then click it (4 clicks): it slides 4 layers down.
+       [bamboo CL2R3C7; click CL2R3C7 x4 (to CL5R3C7)]
+ 61. Bamboo the lone red glass 1 toward the front from where that chain's end stopped. Then click it (4 clicks): it slides 4 rows toward the front.
+       [bamboo CL6R4C7; click CL6R4C7 x4 (to CL6R7C7)]
+ 62. Bamboo the lone red glass 1 right from where that chain's end stopped. Click that same end again - it is now a corner where two red chains meet, so both move at once: one left and one toward the front.
+       [bamboo CL6R8C8; click CL6R8C7]
+ 63. Click the left end of the same red chain: it slides 1 column left.
+       [click CL6R8C6]
+ 64. Bamboo the lone red glass 1 up from where that chain's end stopped. Click it - it is a corner where two red chains meet, so both move at once: one right and one up.
+       [bamboo CL5R8C5; click CL5R8C5]
+ 65. Click the bottom end of the same red chain: it slides 1 layer down.
+       [click CL6R8C6]
+ 66. Bamboo the lone red glass 1 toward the wall from where that chain's end stopped. Then click it (3 clicks): it slides 3 rows toward the wall.
+       [bamboo CL7R7C6; click CL7R7C6 x3 (to CL7R5C6)]
+ 67. Bamboo the lone red glass 1 toward the wall from where that chain's end stopped. Then click it: it slides 1 row toward the wall, all the way to the wall.
+       [bamboo CL7R3C6; click CL7R3C6]
+
+Result: WON, 60 bamboo of 60.

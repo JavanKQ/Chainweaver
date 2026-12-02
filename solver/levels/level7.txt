@@ -1,0 +1,41 @@
+// Level 7 - 3D cube, 6 layers (layer 1 nearest the player), redstone lamps on the front wall (row 1).
+// view: above - the player looks down; row 1 is the front wall, columns left to right.
+// No glass, so no bamboo.
+bamboo 0
+grid C cube
+layer
+#LAMPLAMPLAMPLAMPLAMP
+.RRRRR
+.....R
+.....R
+R....R
+layer
+#LAMPLAMPLAMPLAMPLAMP
+.R....
+......
+..RR..
+R.R..R
+layer
+#LAMP#LAMP#LAMP
+.R....
+......
+...R..
+R....R
+layer
+#LAMP#LAMP#LAMP
+.R.RRR
+...R..
+...R..
+R..RR.
+layer
+#LAMP###LAMP
+.R...R
+......
+......
+R..R..
+layer
+#LAMPLAMPLAMPLAMPLAMP
+.RRRRR
+......
+......
+RRR...

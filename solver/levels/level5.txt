@@ -1,0 +1,20 @@
+// Level 5 - flat 2D grid, no bamboo: only existing concrete can be clicked.
+bamboo 0
+grid R
+.....OR#..Pp...
+OoOA...#.PPK..LL
+..AAPKpkPK#l.pk....
+..a...O.L.PK.PRR
+.PAr..o#YY..pPP
+PP.R..o#..P.p..
+..PLlLO#....P..
+###.#######R##.
+R..LlLO#...r..p
+...YBL..OO...ARP
+BNbnBNYbl..#OPKpkPKA.R
+O.R.bl.....O....
+oPKpkPKBLblBL#LLOBNbnBN.
+O.PKPK...#..P....
+.......#..PBLblBL.
+###########.###
+###########SEA###

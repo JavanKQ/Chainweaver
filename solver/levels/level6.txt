@@ -1,0 +1,61 @@
+// Level 6 - 3D cube, 6 layers, redstone lamps: red concrete must touch every lamp at once.
+// view: above - the player looks down; layer 0 is the ceiling (nearest them), row 1 the front wall.
+// The ceiling lamp is over R4C5 of layer 1.  No glass, so no bamboo.
+bamboo 0
+grid C cube
+layer 0
+########
+########
+########
+####LAMP###
+########
+########
+########
+layer
+########
+#......#
+#......#
+#......#
+#......#
+#......#
+#......#
+layer
+########
+#......#
+#......#
+#......#
+#......#
+#......#
+#......#
+layer
+###LAMP####
+#......#
+#......LAMP
+#..RR..#
+#..RR..#
+#......#
+#......#
+layer
+########
+#......#
+#......#
+#..RR..#
+LAMP..RR..#
+#......#
+#......#
+layer
+########
+#......#
+#......#
+#......#
+#......#
+#......#
+#......#
+layer
+########
+#......#
+#......#
+#......#
+#......#
+#......#
+#......#

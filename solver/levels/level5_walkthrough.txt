@@ -1,0 +1,260 @@
+levels/level5.txt - walkthrough (0 bamboo)
+
+How to read this: rows are counted from the top (row 1) and columns from the left
+(column 1), the same as the layout you typed in.  "(6 clicks)" means click the end, then click it
+again where it moved to, 6 clicks in all.  A chain slides toward the end you click.  The [...]
+line under each step gives the exact cells (R<row>C<column>) if you need to check one.
+
+PART 1: Free the red pair in row 4 and slide it left to column 8
+  1. Click the top end of the 4-long purple chain running up-down in column 13 (3 clicks): it slides 3 rows up, all the way to the top.
+       [click R4C13 x3 (to R2C13)]
+  2. Click the left end of the 2-long purple chain lying left-right in row 5: it slides 1 column left.
+       [click R5C14]
+  3. Click that same end again - it is now a corner where two purple chains meet, so both move at once: one left and one down.
+       [click R5C13]
+  4. Click the right end of the 2-long yellow chain lying left-right in row 5: it slides 1 column right.
+       [click R5C10]
+  5. Click the purple block on row 5, column 13 - it is a corner where two purple chains meet, so both move at once: one right and one up.
+       [click R5C13]
+  6. Click the right end of the yellow chain you moved in step 4: it slides 1 column right.
+       [click R5C11]
+  7. Click the right end of the purple chain you moved in step 5: it slides 1 column right, all the way to the right edge.
+       [click R5C14]
+  8. Click the bottom end of the purple chain you moved in step 5 (2 clicks): it slides 2 rows down.
+       [click R4C13 x2 (to R5C13)]
+  9. Click the left end of the 2-long lime chain lying left-right in row 2 (2 clicks): it slides 2 columns left.
+       [click R2C14 x2 (to R2C13)]
+ 10. Click the left end of the yellow chain you moved in step 6 (2 clicks): it slides 2 columns left, up against the wall.
+       [click R5C11 x2 (to R5C10)]
+ 11. Click the bottom end of the 3-long pink chain running up-down in column 11: it slides 1 row down.
+       [click R4C11]
+ 12. Click the left end of the lime chain you moved in step 9: it slides 1 column left.
+       [click R2C12]
+ 13. Click the top end of the purple chain you moved in step 8 (2 clicks): it slides 2 rows up, all the way to the top.
+       [click R3C13 x2 (to R2C13)]
+ 14. Click the left end of the same purple chain: it slides 1 column left.
+       [click R1C11]
+ 15. Click the bottom end of the same purple chain (2 clicks): it slides 2 rows down.
+       [click R2C10 x2 (to R3C10)]
+ 16. Click the left end of the lime chain you moved in step 12 (2 clicks): it slides 2 columns left, up against the wall.
+       [click R2C11 x2 (to R2C10)]
+ 17. Click the top end of the same lime chain: it slides 1 row up, all the way to the top.
+       [click R2C9]
+ 18. Click the top end of the pink chain you moved in step 11: it slides 1 row up.
+       [click R3C11]
+ 19. Click the right end of the yellow chain you moved in step 10 (2 clicks): it slides 2 columns right.
+       [click R5C10 x2 (to R5C11)]
+ 20. Click the bottom end of the purple chain you moved in step 15 (2 clicks): it slides 2 rows down.
+       [click R4C10 x2 (to R5C10)]
+ 21. Click the left end of the purple chain you moved in step 7: it slides 1 column left.
+       [click R5C14]
+ 22. Click the bottom end of the same purple chain: it slides 1 row down.
+       [click R5C13]
+ 23. Click the right end of the purple chain you moved in step 20: it slides 1 column right.
+       [click R6C11]
+ 24. Click the purple block on row 6, column 13 - it is a corner where two purple chains meet, so both move at once: one right and one down.
+       [click R6C13]
+ 25. Click the purple block on row 6, column 14 - it is a corner where two purple chains meet, so both move at once: one right and one down.
+       [click R6C14]
+ 26. Click the left end of the same purple chain: it slides 1 column left.
+       [click R7C13]
+ 27. Click the right end of the yellow chain you moved in step 19: it slides 1 column right.
+       [click R5C12]
+ 28. Click the left end of the purple chain you moved in step 26: it slides 1 column left.
+       [click R7C12]
+ 29. Click the top end of the same purple chain: it slides 1 row up.
+       [click R6C11]
+ 30. Click the left end of the same purple chain: it slides 1 column left, up against the wall.
+       [click R5C10]
+ 31. Click the left end of the purple chain you moved in step 25 (2 clicks): it slides 2 columns left.
+       [click R6C14 x2 (to R6C13)]
+ 32. Click the left end of the same purple chain: it slides 1 column left.
+       [click R6C11]
+ 33. Click that same end again - it is now a corner where two purple chains meet, so both move at once: one left and one down.
+       [click R6C10]
+ 34. Click the bottom end of the pink chain you moved in step 18 (2 clicks): it slides 2 rows down.
+       [click R4C11 x2 (to R5C11)]
+ 35. Click the left end of the 2-long red chain lying left-right in row 4 (2 clicks): it slides 2 columns left.
+       [click R4C14 x2 (to R4C13)]
+ 36. Click the bottom end of the pink chain you moved in step 34: it slides 1 row down, up against the wall.
+       [click R6C11]
+ 37. Click the left end of the red chain you moved in step 35 (4 clicks): it slides 4 columns left.
+       [click R4C12 x4 (to R4C9)]
+
+PART 2: Clear the aquas, pink and oranges out of row 4, columns 4-7
+ 38. Click the top end of the 2-long aqua chain running up-down in column 4: it slides 1 row up, all the way to the top.
+       [click R2C4]
+ 39. Click the left end of the 3-long pink chain lying left-right in row 3: it slides 1 column left.
+       [click R3C5]
+ 40. Click the bottom end of the 3-long aqua chain running up-down in column 3: it slides 1 row down.
+       [click R5C3]
+ 41. Click the left end of the pink chain you moved in step 39 (3 clicks): it slides 3 columns left, all the way to the left edge.
+       [click R3C4 x3 (to R3C2)]
+ 42. Click the right end of the same pink chain (4 clicks): it slides 4 columns right, up against the wall.
+       [click R3C3 x4 (to R3C6)]
+ 43. Click the bottom end of the aqua chain you moved in step 38: it slides 1 row down.
+       [click R2C4]
+ 44. Click the top end of the aqua chain you moved in step 40: it slides 1 row up.
+       [click R4C3]
+ 45. Click the bottom end of the aqua chain you moved in step 43: it slides 1 row down.
+       [click R3C4]
+ 46. Click the right end of the 3-long orange chain lying left-right in row 2 (2 clicks): it slides 2 columns right.
+       [click R2C3 x2 (to R2C4)]
+ 47. Click the left end of the aqua chain you moved in step 44: it slides 1 column left.
+       [click R3C3]
+ 48. Click the right end of the orange chain you moved in step 46: it slides 1 column right.
+       [click R2C5]
+ 49. Click the left end of the pink chain you moved in step 42: it slides 1 column left.
+       [click R3C5]
+ 50. Click the top end of the 4-long orange chain running up-down in column 7 (2 clicks): it slides 2 rows up.
+       [click R4C7 x2 (to R3C7)]
+ 51. Click the bottom end of the aqua chain you moved in step 44: it slides 1 row down.
+       [click R5C3]
+ 52. Click the left end of the pink chain you moved in step 49: it slides 1 column left.
+       [click R3C4]
+ 53. Click the bottom end of the orange chain you moved in step 48 (2 clicks): it slides 2 rows down.
+       [click R2C6 x2 (to R3C6)]
+ 54. Click the left end of the 2-long aqua chain lying left-right in row 4 (2 clicks): it slides 2 columns left, all the way to the left edge.
+       [click R4C3 x2 (to R4C2)]
+ 55. Click the top end of the 2-long aqua chain running up-down in column 2: it slides 1 row up.
+       [click R3C2]
+ 56. Click the bottom end of the orange chain you moved in step 50 (2 clicks): it slides 2 rows down, up against the wall.
+       [click R5C7 x2 (to R6C7)]
+ 57. Click the orange block on row 4, column 6 - it is a corner where two orange chains meet, so both move at once: one left and one down.
+       [click R4C6]
+ 58. Click the left end of the same orange chain (3 clicks): it slides 3 columns left.
+       [click R4C5 x3 (to R4C3)]
+
+PART 3: Red turns down column 4, through the wall gap, to row 12
+ 59. Click the left end of the red chain you moved in step 37 (4 clicks): it slides 4 columns left.
+       [click R4C8 x4 (to R4C5)]
+ 60. Click the bottom end of the 2-long purple chain running up-down in column 2: it slides 1 row down, up against the wall.
+       [click R6C2]
+ 61. Click the left end of the same purple chain: it slides 1 column left, all the way to the left edge.
+       [click R7C2]
+ 62. Click the top end of the same purple chain: it slides 1 row up.
+       [click R6C1]
+ 63. Click the top end of the purple chain you moved in step 60: it slides 1 row up.
+       [click R6C2]
+ 64. Click the left end of the 3-long lime chain lying left-right in row 7 (3 clicks): it slides 3 columns left, all the way to the left edge.
+       [click R7C4 x3 (to R7C2)]
+ 65. Click the bottom end of the red chain you moved in step 59 (2 clicks): it slides 2 rows down.
+       [click R6C4 x2 (to R7C4)]
+ 66. Click the left end of the 2-long orange chain lying left-right in row 10: it slides 1 column left.
+       [click R10C8]
+ 67. Click that same end again - it is now a corner where two orange chains meet, so both move at once: one left and one down.
+       [click R10C7]
+ 68. Click the right end of the 3-long lime chain lying left-right in row 9: it slides 1 column right, up against the wall.
+       [click R9C6]
+ 69. Click the bottom end of the red chain you moved in step 65: it slides 1 row down.
+       [click R8C4]
+ 70. Click the bottom end of the 2-long yellow chain running up-down in column 4: it slides 1 row down.
+       [click R11C4]
+ 71. Click the bottom end of the red chain you moved in step 69: it slides 1 row down.
+       [click R9C4]
+ 72. Click the pink block on row 14, column 4 - it is a corner where two pink chains meet, so both move at once: one right and one down.
+       [click R14C4]
+ 73. Click the bottom end of the yellow chain you moved in step 70: it slides 1 row down.
+       [click R12C4]
+ 74. Click the right end of the pink chain you moved in step 72: it slides 1 column right.
+       [click R14C5]
+ 75. Click the bottom end of the yellow chain you moved in step 73: it slides 1 row down.
+       [click R13C4]
+
+PART 4: Clear the blue and slide the red pair along row 12 to the gap at column 8
+ 76. Click the top end of the same yellow chain (2 clicks): it slides 2 rows up.
+       [click R13C4 x2 (to R12C4)]
+ 77. Click the right end of the pink chain you moved in step 74: it slides 1 column right, up against the wall.
+       [click R14C6]
+ 78. Click the blue block on row 13, column 5 - it is a corner where two blue chains meet, so both move at once: one left and one down.
+       [click R13C5]
+ 79. Click the bottom end of the same blue chain: it slides 1 row down, up against the wall.
+       [click R14C5]
+ 80. Click the right end of the blue chain you moved in step 78: it slides 1 column right, up against the wall.
+       [click R13C6]
+ 81. Click the bottom end of the yellow chain you moved in step 76: it slides 1 row down.
+       [click R12C4]
+ 82. Click the bottom end of the red chain you moved in step 71: it slides 1 row down.
+       [click R10C4]
+ 83. Click the top end of the 2-long blue chain running up-down in column 5 (2 clicks): it slides 2 rows up.
+       [click R12C5 x2 (to R11C5)]
+ 84. Click the bottom end of the yellow chain you moved in step 81: it slides 1 row down.
+       [click R13C4]
+ 85. Click the bottom end of the red chain you moved in step 82: it slides 1 row down.
+       [click R11C4]
+ 86. Click the right end of the same red chain (4 clicks): it slides 4 columns right.
+       [click R12C4 x4 (to R12C7)]
+
+PART 5: Free the purple at R10C15 (top-right)
+ 87. Click the top end of the pink chain you moved in step 36 (2 clicks): it slides 2 rows up.
+       [click R5C11 x2 (to R4C11)]
+ 88. Click the bottom end of the purple chain you moved in step 33: it slides 1 row down, up against the wall.
+       [click R6C9]
+ 89. Click the right end of the same purple chain: it slides 1 column right.
+       [click R7C10]
+ 90. Click the purple block on row 6, column 10 - it is a corner where two purple chains meet, so both move at once: one right and one up.
+       [click R6C10]
+ 91. Click the right end of the same purple chain: it slides 1 column right.
+       [click R6C11]
+ 92. Click the right end of the same purple chain (2 clicks): it slides 2 columns right, all the way to the right edge.
+       [click R6C13 x2 (to R6C14)]
+ 93. Click the right end of the purple chain you moved in step 89 (3 clicks): it slides 3 columns right, all the way to the right edge.
+       [click R7C12 x3 (to R7C14)]
+ 94. Click the bottom end of the same purple chain: it slides 1 row down.
+       [click R7C15]
+ 95. Click the left end of the purple chain you moved in step 93: it slides 1 column left.
+       [click R7C14]
+ 96. Click the top end of the purple chain you moved in step 94: it slides 1 row up.
+       [click R8C15]
+
+PART 6: Unlock the right-side orange and pink, run the red pair to the right edge of row 12
+ 97. Click the right end of the orange chain you moved in step 67 (2 clicks): it slides 2 columns right.
+       [click R10C7 x2 (to R10C8)]
+ 98. Click that same end again - it is now a corner where two orange chains meet, so both move at once: one right and one up.
+       [click R10C9]
+ 99. Click the right end of the same orange chain: it slides 1 column right.
+       [click R10C10]
+100. Click the top end of the 2-long aqua chain running up-down in column 13: it slides 1 row up, up against the wall.
+       [click R10C13]
+101. Click the right end of the 3-long pink chain lying left-right in row 11 (2 clicks): it slides 2 columns right.
+       [click R11C12 x2 (to R11C13)]
+102. Click the top end of the 2-long orange chain running up-down in column 11: it slides 1 row up.
+       [click R12C11]
+103. Click the orange block on row 10, column 11 - it is a corner where two orange chains meet, so both move at once: one right and one up.
+       [click R10C11]
+104. Click the orange block on row 10, column 11 - it is a corner where two orange chains meet, so both move at once: one left and one down.
+       [click R10C11]
+105. Click the left end of the same orange chain: it slides 1 column left.
+       [click R10C10]
+106. Click the top end of the orange chain you moved in step 104: it slides 1 row up.
+       [click R11C11]
+107. Click the right end of the red chain you moved in step 86 (7 clicks): it slides 7 columns right, all the way to the right edge.
+       [click R12C8 x7 (to R12C14)]
+
+PART 7: Red up column 15, left along row 10 into column 12, and down to the lantern
+108. Click the orange block on row 10, column 11 - it is a corner where two orange chains meet, so both move at once: one right and one up.
+       [click R10C11]
+109. Click the left end of the pink chain you moved in step 101 (2 clicks): it slides 2 columns left.
+       [click R11C12 x2 (to R11C11)]
+110. Click the bottom end of the aqua chain you moved in step 100 (2 clicks): it slides 2 rows down.
+       [click R10C13 x2 (to R11C13)]
+111. Click the top end of the red chain you moved in step 107: it slides 1 row up.
+       [click R11C15]
+112. Click the left end of the orange chain you moved in step 108: it slides 1 column left.
+       [click R10C11]
+113. Click the left end of the red chain you moved in step 111 (2 clicks): it slides 2 columns left.
+       [click R10C14 x2 (to R10C13)]
+114. Click the left end of the pink chain you moved in step 109: it slides 1 column left, up against the wall.
+       [click R11C10]
+115. Click the bottom end of the red chain you moved in step 113 (2 clicks): it slides 2 rows down.
+       [click R10C12 x2 (to R11C12)]
+116. Click the right end of the 3-long brown chain lying left-right in row 13: it slides 1 column right, all the way to the right edge.
+       [click R13C14]
+117. Click the bottom end of the red chain you moved in step 115 (2 clicks): it slides 2 rows down.
+       [click R12C12 x2 (to R13C12)]
+118. Click the right end of the 3-long blue chain lying left-right in row 15: it slides 1 column right, all the way to the right edge.
+       [click R15C14]
+119. Click the bottom end of the red chain you moved in step 117 (2 clicks): it slides 2 rows down, all the way to the bottom.
+       [click R14C12 x2 (to R15C12)]
+
+Result: WON, 0 bamboo of 0.

@@ -1,0 +1,115 @@
+{
+  "bamboo_used": 12,
+  "remaining_bamboo": 48,
+  "action_count": 12,
+  "actions": [
+    {
+      "kind": "b",
+      "coordinate": [
+        6,
+        3,
+        7
+      ],
+      "text": "BAMBOO (6,3,7)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        5,
+        3,
+        1
+      ],
+      "text": "BAMBOO (5,3,1)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        4,
+        8,
+        1
+      ],
+      "text": "BAMBOO (4,8,1)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        7,
+        3,
+        2
+      ],
+      "text": "BAMBOO (7,3,2)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        4,
+        9,
+        4
+      ],
+      "text": "BAMBOO (4,9,4)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        4,
+        3,
+        5
+      ],
+      "text": "BAMBOO (4,3,5)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        4,
+        4,
+        5
+      ],
+      "text": "BAMBOO (4,4,5)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        5,
+        8,
+        5
+      ],
+      "text": "BAMBOO (5,8,5)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        8,
+        8,
+        6
+      ],
+      "text": "BAMBOO (8,8,6)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        1,
+        4,
+        7
+      ],
+      "text": "BAMBOO (1,4,7)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        6,
+        7,
+        7
+      ],
+      "text": "BAMBOO (6,7,7)"
+    },
+    {
+      "kind": "b",
+      "coordinate": [
+        2,
+        8,
+        7
+      ],
+      "text": "BAMBOO (2,8,7)"
+    }
+  ]
+}

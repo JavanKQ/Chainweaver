@@ -1,0 +1,11 @@
+10 stages; bamboo used so far 0 of 60
+stage 1/10 (route actions 1-7), bamboo left 60
+      8 ways through this stage; best: 21 bamboo now, ~39 estimated for the rest
+  stage 1 done: 21 bamboo (total 21, 39s)
+stage 2/10 (route actions 8-11), bamboo left 39
+      6 ways through this stage; best: 9 bamboo now, ~28 estimated for the rest
+  stage 2 done: 9 bamboo (total 30, 11s)
+stage 3/10 (route actions 12-17), bamboo left 30
+  STUCK at stage 3: no way found within the bamboo left
+not finished | bamboo used 30 / 60
+written levels/level4_stages.txt

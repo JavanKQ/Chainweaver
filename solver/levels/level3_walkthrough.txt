@@ -1,0 +1,371 @@
+LEVEL 3 WALKTHROUGH (plan uses 50 bamboo; you have 49, so it stops one short near the end)
+
+How to read it:
+  Flat grid  = the grid lying on its back. "Far" = away from you, "near" = toward you.
+  Wall grid  = the standing grid. "Up"/"down" as you look at it.
+  Shared row = the one row both grids share (where they cross).
+  Positions in (brackets) count from the edges, e.g. "3rd row from the far edge,
+  5th from the left", only in case the description is ambiguous.
+  A step marked ** moves two chains at once; watch exactly what moves there.
+  After each stage, compare the game with the "Check" board.  If anything differs,
+  stop and report the stage and step number.
+
+==============================================================================
+STAGE 1: Forced start (already played)
+==============================================================================
+  1. Bamboo both ends of the 3-long black line running away from you  (flat grid, 7th row from far edge, 2nd from left & flat grid, 9th row from far edge, 2nd from left)   [bamboo used: 2]
+  2. Click the near end of the 3-long black chain -> it slides toward you.  (flat grid, 9th row from far edge, 2nd from left)
+  3. Bamboo both ends of the 4-long orange side-to-side row  (flat grid, 7th row from far edge, 3rd from left & flat grid, 7th row from far edge, 6th from left)   [bamboo used: 4]
+  4. Click the left end of the 4-long orange chain -> it slides left.  (flat grid, 7th row from far edge, 3rd from left)
+  5. Bamboo the 1st and 2nd of the 4 brown blocks in a line running away from you (counting from the far end)  (flat grid, 8th row from far edge, 6th from left & flat grid, 9th row from far edge, 6th from left)   [bamboo used: 6]
+  6. Click the far end of the 2-long brown chain -> it slides away from you.  (flat grid, 8th row from far edge, 6th from left)
+  7. Bamboo the 1st and 3rd of the 4 pink blocks in a side-to-side row (counting from the left)  (flat grid, 9th row from far edge, 7th from left & flat grid, 9th row from far edge, 9th from left)   [bamboo used: 8]
+  8. Click the left end of the 3-long pink chain -> it slides left.  (flat grid, 9th row from far edge, 7th from left)
+  9. Bamboo both ends of the 2-long red line running away from you  (flat grid, 10th row from far edge, 9th from left & flat grid, 11th row from far edge, 9th from left)   [bamboo used: 10]
+ 10. Click the far end of the 2-long red chain 8 times (keep clicking the same end as it moves) -> it slides away from you one step per click, 8 steps in all.  (flat grid, 10th row from far edge, 9th from left)
+ 11. Click the right end of the 3-long pink chain -> it slides right.  (flat grid, 9th row from far edge, 8th from left)
+
+Check after stage 1 (bamboo used: 10). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  r  .  pk pk pk .  .  l  l 
+A2   .  .  .  .  .  o  .  p  R  r 
+A3   .  p  .  .  .  o  .  .  R  . 
+A4   .  .  .  .  .  y  .  .  .  y 
+A5   l  .  p  .  .  y  bk .  .  . 
+A6   l  .  .  .  .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn r  .  .  . 
+A8   .  Bk r  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   bn bn l  .  .  .  .  p  .  . 
+B4   bn .  l  bn o  o  .  p  .  . 
+B5   g  g  .  .  y  y  y  .  y  y 
+B6   .  .  .  .  bn .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   .  .  bn g  r  bk r  .  .  . 
+B9   .  bn .  g  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  r  .  . 
+B11  .  .  p  .  r  .  g  .  .  bn
+B12  .  .  p  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 2: Bamboo the remaining red blocks
+==============================================================================
+  1. Bamboo the lone red block just right of a lime block  (flat grid, 1st row from far edge, 2nd from left)   [bamboo used: 11]
+  2. Bamboo the right end of the 2-long red side-to-side row  (flat grid, 2nd row from far edge, 10th from left)   [bamboo used: 12]
+  3. Bamboo the lone red block just right of a brown block  (flat grid, 7th row from far edge, 7th from left)   [bamboo used: 13]
+  4. Bamboo the lone red block just right of a black block  (flat grid, 8th row from far edge, 3rd from left)   [bamboo used: 14]
+  5. Bamboo the lone red block just below an orange block  (wall grid, 10th row from top, 8th from left)   [bamboo used: 15]
+  6. Bamboo the lone red block just above a yellow block  (wall grid, 11th row from top, 5th from left)   [bamboo used: 16]
+  7. Bamboo the lone red block just left of a black block  (wall grid, 8th row from top, 5th from left)   [bamboo used: 17]
+  8. Bamboo the lone red block just right of a black block  (wall grid, 8th row from top, 7th from left)   [bamboo used: 18]
+
+Check after stage 2 (bamboo used: 18). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  .  pk pk pk .  .  l  l 
+A2   .  .  .  .  .  o  .  p  R  R 
+A3   .  p  .  .  .  o  .  .  R  . 
+A4   .  .  .  .  .  y  .  .  .  y 
+A5   l  .  p  .  .  y  bk .  .  . 
+A6   l  .  .  .  .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   bn bn l  .  .  .  .  p  .  . 
+B4   bn .  l  bn o  o  .  p  .  . 
+B5   g  g  .  .  y  y  y  .  y  y 
+B6   .  .  .  .  bn .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   .  .  bn g  R  bk R  .  .  . 
+B9   .  bn .  g  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  p  .  R  .  g  .  .  bn
+B12  .  .  p  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 3: Pink line in the far row slides left (makes room in column 6)
+==============================================================================
+  1. Bamboo both ends of the 3-long pink side-to-side row  (flat grid, 1st row from far edge, 4th from left & flat grid, 1st row from far edge, 6th from left)   [bamboo used: 20]
+  2. Click the left end of the 3-long pink chain -> it slides left.  (flat grid, 1st row from far edge, 4th from left)
+
+Check after stage 3 (bamboo used: 20). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  Pk pk Pk .  .  .  l  l 
+A2   .  .  .  .  .  o  .  p  R  R 
+A3   .  p  .  .  .  o  .  .  R  . 
+A4   .  .  .  .  .  y  .  .  .  y 
+A5   l  .  p  .  .  y  bk .  .  . 
+A6   l  .  .  .  .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   bn bn l  .  .  .  .  p  .  . 
+B4   bn .  l  bn o  o  .  p  .  . 
+B5   g  g  .  .  y  y  y  .  y  y 
+B6   .  .  .  .  bn .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   .  .  bn g  R  bk R  .  .  . 
+B9   .  bn .  g  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  p  .  R  .  g  .  .  bn
+B12  .  .  p  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 4: Orange pair in the flat grid moves away from you
+==============================================================================
+  1. Bamboo both ends of the 2-long orange line running away from you  (flat grid, 2nd row from far edge, 6th from left & flat grid, 3rd row from far edge, 6th from left)   [bamboo used: 22]
+  2. Click the far end of the 2-long orange chain -> it slides away from you.  (flat grid, 2nd row from far edge, 6th from left)
+
+Check after stage 4 (bamboo used: 22). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  Pk pk Pk O  .  .  l  l 
+A2   .  .  .  .  .  O  .  p  R  R 
+A3   .  p  .  .  .  .  .  .  R  . 
+A4   .  .  .  .  .  y  .  .  .  y 
+A5   l  .  p  .  .  y  bk .  .  . 
+A6   l  .  .  .  .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   bn bn l  .  .  .  .  p  .  . 
+B4   bn .  l  bn o  o  .  p  .  . 
+B5   g  g  .  .  y  y  y  .  y  y 
+B6   .  .  .  .  bn .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   .  .  bn g  R  bk R  .  .  . 
+B9   .  bn .  g  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  p  .  R  .  g  .  .  bn
+B12  .  .  p  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 5: Brown relay on the wall grid (clears the way for the purple)
+==============================================================================
+  1. Bamboo both ends of the 2-long lime up-and-down column  (wall grid, 4th row from top, 3rd from left & wall grid, 3rd row from top, 3rd from left)   [bamboo used: 24]
+  2. Click the bottom end of the 2-long lime chain -> it slides down.  (wall grid, 4th row from top, 3rd from left)
+  3. Bamboo both ends of the 2-long brown side-to-side row  (wall grid, 3rd row from top, 1st from left & wall grid, 3rd row from top, 2nd from left)   [bamboo used: 26]
+  4. Click the right end of the 2-long brown chain 2 times (keep clicking the same end as it moves) -> it slides right one step per click, 2 steps in all.  (wall grid, 3rd row from top, 2nd from left)
+  5. Bamboo the bottom end of the 2-long brown up-and-down column  (wall grid, 4th row from top, 4th from left)   [bamboo used: 27]
+  6. Click the bottom end of the 2-long brown chain 2 times (keep clicking the same end as it moves) -> it slides down one step per click, 2 steps in all.  (wall grid, 4th row from top, 4th from left)
+  7. Bamboo the right end of the 2-long brown side-to-side row  (wall grid, 6th row from top, 5th from left)   [bamboo used: 28]
+  8. Click the brown block where 2 brown chains meet -> the 2-long brown chain slides left AND the 2-long brown chain slides down.  (wall grid, 6th row from top, 4th from left)  ** moves 2 chains at once
+  9. Bamboo both ends of the 3-long green up-and-down column  (wall grid, 10th row from top, 4th from left & wall grid, 8th row from top, 4th from left)   [bamboo used: 30]
+ 10. Click the bottom end of the 3-long green chain -> it slides down.  (wall grid, 10th row from top, 4th from left)
+ 11. Click the bottom end of the 2-long brown chain -> it slides down.  (shared row, 4th from left)
+ 12. Bamboo the left end of the 2-long brown side-to-side row  (wall grid, 8th row from top, 3rd from left)   [bamboo used: 31]
+ 13. Click the left end of the 2-long brown chain 2 times (keep clicking the same end as it moves) -> it slides left one step per click, 2 steps in all.  (wall grid, 8th row from top, 3rd from left)
+
+Check after stage 5 (bamboo used: 31). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  Pk pk Pk O  .  .  l  l 
+A2   .  .  .  .  .  O  .  p  R  R 
+A3   .  p  .  .  .  .  .  .  R  . 
+A4   .  .  .  .  .  y  .  .  .  y 
+A5   l  .  p  .  .  y  bk .  .  . 
+A6   l  .  .  Bn .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   .  .  Bn .  .  .  .  p  .  . 
+B4   bn .  L  .  o  o  .  p  .  . 
+B5   g  g  L  .  y  y  y  .  y  y 
+B6   .  .  Bn .  .  .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   Bn Bn .  .  R  bk R  .  .  . 
+B9   .  bn .  G  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  p  G  R  .  g  .  .  bn
+B12  .  .  p  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 6: Purple comes up from the wall grid and frees the far purple
+==============================================================================
+  1. Bamboo both ends of the 2-long purple up-and-down column  (wall grid, 11th row from top, 3rd from left & wall grid, 12th row from top, 3rd from left)   [bamboo used: 33]
+  2. Click the top end of the 2-long purple chain 4 times (keep clicking the same end as it moves) -> it slides up one step per click, 4 steps in all.  (wall grid, 11th row from top, 3rd from left)
+  3. Bamboo the far end of the 2-long purple line running away from you  (flat grid, 5th row from far edge, 3rd from left)   [bamboo used: 34]
+  4. Click the far end of the 2-long purple chain 3 times (keep clicking the same end as it moves) -> it slides away from you one step per click, 3 steps in all.  (flat grid, 5th row from far edge, 3rd from left)
+  5. Bamboo the left end of the 2-long purple side-to-side row  (flat grid, 3rd row from far edge, 2nd from left)   [bamboo used: 35]
+  6. Click the purple block where 2 purple chains meet -> the 2-long purple chain slides right AND the 2-long purple chain slides toward you.  (flat grid, 3rd row from far edge, 3rd from left)  ** moves 2 chains at once
+  7. Click the right end of the 2-long purple chain 4 times (keep clicking the same end as it moves) -> it slides right one step per click, 4 steps in all.  (flat grid, 3rd row from far edge, 4th from left)
+  8. Bamboo the far end of the 2-long purple line running away from you  (flat grid, 2nd row from far edge, 8th from left)   [bamboo used: 36]
+  9. Click the near end of the 2-long purple chain -> it slides toward you.  (flat grid, 3rd row from far edge, 8th from left)
+
+Check after stage 6 (bamboo used: 36). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  Pk pk Pk O  .  .  l  l 
+A2   .  .  .  .  .  O  .  .  R  R 
+A3   .  .  .  .  .  .  P  P  R  . 
+A4   .  .  P  .  .  y  .  P  .  y 
+A5   l  .  .  .  .  y  bk .  .  . 
+A6   l  .  .  Bn .  y  bk .  .  . 
+A7   .  O  o  o  O  Bn R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl .  Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   .  .  Bn .  .  .  .  p  .  . 
+B4   bn .  L  .  o  o  .  p  .  . 
+B5   g  g  L  .  y  y  y  .  y  y 
+B6   .  .  Bn .  .  .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   Bn Bn P  .  R  bk R  .  .  . 
+B9   .  bn .  G  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  .  G  R  .  g  .  .  bn
+B12  .  .  .  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 7: Column-6 shuffle in the flat grid (opens a gap for the red)
+==============================================================================
+  1. Click the near end of the 2-long brown chain -> it slides toward you.  (flat grid, 8th row from far edge, 6th from left)
+  2. Bamboo both ends of the 3-long yellow line running away from you  (flat grid, 4th row from far edge, 6th from left & shared row, 6th from left)   [bamboo used: 38]
+  3. Click the near end of the 3-long yellow chain -> it slides toward you.  (shared row, 6th from left)
+  4. Click the near end of the 2-long orange chain 2 times (keep clicking the same end as it moves) -> it slides toward you one step per click, 2 steps in all.  (flat grid, 2nd row from far edge, 6th from left)
+
+Check after stage 7 (bamboo used: 38). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  R  Pk pk Pk .  .  .  l  l 
+A2   .  .  .  .  .  .  .  .  R  R 
+A3   .  .  .  .  .  O  P  P  R  . 
+A4   .  .  P  .  .  O  .  P  .  y 
+A5   l  .  .  .  .  Y  bk .  .  . 
+A6   l  .  .  Bn .  y  bk .  .  . 
+A7   .  O  o  o  O  Y  R  .  .  . 
+A8   .  Bk R  .  .  Bn .  .  .  . 
+A9   .  bk .  .  bl Bn Pk pk Pk pk
+A10  r  Bk .  .  bl bn .  .  .  . 
+A11  l  l  .  .  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   .  .  Bn .  .  .  .  p  .  . 
+B4   bn .  L  .  o  o  .  p  .  . 
+B5   g  g  L  .  y  y  y  .  y  y 
+B6   .  .  Bn .  .  .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   Bn Bn P  .  R  bk R  .  .  . 
+B9   .  bn .  G  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  .  G  R  .  g  .  .  bn
+B12  .  .  .  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 8: Red crosses the far row, comes down the left side; column-6 shuffle again
+==============================================================================
+  1. Click the left end of the 2-long red chain 7 times (keep clicking the same end as it moves) -> it slides left one step per click, 7 steps in all.  (flat grid, 2nd row from far edge, 9th from left)
+  2. Click the left end of the 4-long orange chain -> it slides left.  (flat grid, 7th row from far edge, 2nd from left)
+  3. Bamboo both ends of the 2-long lime side-to-side row  (flat grid, 11th row from far edge, 1st from left & flat grid, 11th row from far edge, 2nd from left)   [bamboo used: 40]
+  4. Click the right end of the 2-long lime chain 2 times (keep clicking the same end as it moves) -> it slides right one step per click, 2 steps in all.  (flat grid, 11th row from far edge, 2nd from left)
+  5. Click the near end of the 3-long black chain -> it slides toward you.  (flat grid, 10th row from far edge, 2nd from left)
+  6. Bamboo a middle block of the 4-long orange side-to-side row  (flat grid, 7th row from far edge, 2nd from left)   [bamboo used: 41]
+  7. Click the right end of the 3-long orange chain -> it slides right.  (flat grid, 7th row from far edge, 4th from left)
+  8. Click the red block where 2 red chains meet -> the 2-long red chain slides left AND the 2-long red chain slides toward you.  (flat grid, 2nd row from far edge, 2nd from left)  ** moves 2 chains at once
+  9. Click the near end of the 2-long red chain 5 times (keep clicking the same end as it moves) -> it slides toward you one step per click, 5 steps in all.  (flat grid, 3rd row from far edge, 2nd from left)
+ 10. Click the right end of the 2-long red chain 2 times (keep clicking the same end as it moves) -> it slides right one step per click, 2 steps in all.  (flat grid, 8th row from far edge, 3rd from left)
+ 11. Click the far end of the 2-long orange chain 2 times (keep clicking the same end as it moves) -> it slides away from you one step per click, 2 steps in all.  (flat grid, 3rd row from far edge, 6th from left)
+ 12. Click the far end of the 3-long yellow chain 2 times (keep clicking the same end as it moves) -> it slides away from you one step per click, 2 steps in all.  (flat grid, 5th row from far edge, 6th from left)
+ 13. Click the far end of the 2-long brown chain 2 times (keep clicking the same end as it moves) -> it slides away from you one step per click, 2 steps in all.  (flat grid, 8th row from far edge, 6th from left)
+
+Check after stage 8 (bamboo used: 41). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  .  Pk pk Pk O  .  .  l  l 
+A2   R  .  .  .  .  O  .  .  .  . 
+A3   .  .  .  .  .  Y  P  P  R  . 
+A4   .  .  P  .  .  y  .  P  .  y 
+A5   l  .  .  .  .  Y  bk .  .  . 
+A6   l  .  .  Bn .  Bn bk .  .  . 
+A7   O  R  O  o  O  Bn R  .  .  . 
+A8   .  .  .  R  R  .  .  .  .  . 
+A9   .  Bk .  .  bl .  Pk pk Pk pk
+A10  r  bk .  .  bl bn .  .  .  . 
+A11  .  Bk L  L  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  .  #  #  #  #  # 
+B3   .  .  Bn .  .  .  .  p  .  . 
+B4   bn .  L  .  o  o  .  p  .  . 
+B5   g  g  L  .  y  y  y  .  y  y 
+B6   .  .  Bn .  .  .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   Bn Bn P  .  R  bk R  .  .  . 
+B9   .  bn .  G  .  .  o  o  o  o 
+B10  o  .  .  g  .  .  .  R  .  . 
+B11  .  .  .  G  R  .  g  .  .  bn
+B12  .  .  .  p  y  .  g  .  .  bn
+
+==============================================================================
+STAGE 9: Red crosses into the wall grid and climbs to the sea lantern
+==============================================================================
+  1. Click the right end of the 2-long red chain 2 times (keep clicking the same end as it moves) -> it slides right one step per click, 2 steps in all.  (flat grid, 8th row from far edge, 5th from left)
+  2. Bamboo both ends of the 2-long black line running away from you  (flat grid, 5th row from far edge, 7th from left & shared row, 7th from left)   [bamboo used: 43]
+  3. Click the far end of the 2-long black chain -> it slides away from you.  (flat grid, 5th row from far edge, 7th from left)
+  4. Click the far end of the 2-long red chain -> it slides away from you.  (flat grid, 7th row from far edge, 7th from left)
+  5. Bamboo the 1st and 3rd of the 4 orange blocks in a side-to-side row (counting from the left)  (wall grid, 9th row from top, 7th from left & wall grid, 9th row from top, 9th from left)   [bamboo used: 45]
+  6. Click the left end of the 3-long orange chain -> it slides left.  (wall grid, 9th row from top, 7th from left)
+  7. Bamboo a middle block of the 3-long orange side-to-side row  (wall grid, 9th row from top, 7th from left)   [bamboo used: 46]
+  8. Click the right end of the 2-long orange chain -> it slides right.  (wall grid, 9th row from top, 8th from left)
+  9. Click the bottom end of the 2-long red chain 2 times (keep clicking the same end as it moves) -> it slides down one step per click, 2 steps in all.  (wall grid, 8th row from top, 7th from left)
+ 10. Click the left end of the 2-long red chain 2 times (keep clicking the same end as it moves) -> it slides left one step per click, 2 steps in all.  (wall grid, 10th row from top, 7th from left)
+ 11. Click the top end of the 2-long red chain -> it slides up.  (wall grid, 10th row from top, 5th from left)
+ 12. Click the top end of the 2-long red chain 2 times (keep clicking the same end as it moves) -> it slides up one step per click, 2 steps in all.  (wall grid, 8th row from top, 5th from left)
+ 13. Bamboo both ends of the 3-long yellow side-to-side row  (wall grid, 5th row from top, 5th from left & wall grid, 5th row from top, 7th from left)   [bamboo used: 48]
+ 14. Click the right end of the 3-long yellow chain -> it slides right.  (wall grid, 5th row from top, 7th from left)
+ 15. Click the top end of the 2-long red chain -> it slides up.  (wall grid, 6th row from top, 5th from left)
+ 16. Bamboo both ends of the 2-long orange side-to-side row  (wall grid, 4th row from top, 5th from left & wall grid, 4th row from top, 6th from left)   [bamboo used: 50]   <-- OUT OF BAMBOO HERE (budget 49): stop
+ 17. Click the right end of the 2-long orange chain -> it slides right.  (wall grid, 4th row from top, 6th from left)
+ 18. Click the top end of the 2-long red chain 3 times (keep clicking the same end as it moves) -> it slides up one step per click, 3 steps in all.  (wall grid, 5th row from top, 5th from left)
+
+Check after stage 9 (bamboo used: 50). Lowercase = glass, Capital = concrete:
+Grid A (flat)
+A1   l  .  Pk pk Pk O  .  .  l  l 
+A2   R  .  .  .  .  O  .  .  .  . 
+A3   .  .  .  .  .  Y  P  P  R  . 
+A4   .  .  P  .  .  y  Bk P  .  y 
+A5   l  .  .  .  .  Y  Bk .  .  . 
+A6   l  .  .  Bn .  Bn .  .  .  . 
+A7   O  R  O  o  O  Bn R  .  .  . 
+A8   .  .  .  .  .  R  .  .  .  . 
+A9   .  Bk .  .  bl .  Pk pk Pk pk
+A10  r  bk .  .  bl bn .  .  .  . 
+A11  .  Bk L  L  r  bn y  .  .  . 
+Grid B (vertical)
+B1   #  #  #  # SEA #  #  #  #  # 
+B2   #  #  #  #  R  #  #  #  #  # 
+B3   .  .  Bn .  R  .  .  p  .  . 
+B4   bn .  L  .  .  O  O  p  .  . 
+B5   g  g  L  .  .  Y  y  Y  y  y 
+B6   .  .  Bn .  .  .  .  .  p  p 
+B7   (shared row, see flat grid)
+B8   Bn Bn P  .  .  bk .  .  .  . 
+B9   .  bn .  G  .  O  R  O  O  o 
+B10  o  .  .  g  R  R  .  .  .  . 
+B11  .  .  .  G  .  .  g  .  .  bn
+B12  .  .  .  p  y  .  g  .  .  bn
+

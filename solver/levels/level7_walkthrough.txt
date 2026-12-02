@@ -1,0 +1,45 @@
+levels/level7.txt - walkthrough (0 bamboo)
+
+How to read this: you look down from above.  Layers go from the top layer (just under
+the ceiling, nearest you) down to the bottom layer.  The front wall is ahead of you and the empty
+wall is behind you; rows are counted from the front or the back, columns from the left or the
+right.  "Up" is toward you, "forward" is toward the front wall, "back" is toward the empty wall.
+"(6 clicks)" means click the end, then click it again where it moved to, 6 clicks in all.
+A chain slides toward the end you click.  The [...] line under each step gives the exact cells
+(CL<layer>R<row>C<column>; layer 1 = top, row 1 = the front wall) if you need to check one.
+
+PART 1: plan
+  1. Click the red block on the 3rd layer from the bottom, the back row (against the empty wall), the 3rd column from the right - it is a corner where two red chains meet, so both move at once: one left and one up (toward you).
+       [click CL4R5C4]
+  2. Click the front end of the same red chain: it slides 1 row forward (toward the front wall).
+       [click CL3R4C4]
+  3. Click that same end again - it is now a corner where two red chains meet, so both move at once: one up (toward you) and one forward (toward the front wall).
+       [click CL3R3C4]
+  4. Click the red block on the 2nd layer from the top, the 2nd row from the front, the 3rd column from the right - it is a corner where two red chains meet, so both move at once: one up (toward you) and one forward (toward the front wall).
+       [click CL2R3C4]
+  5. Click the front end of the 2-long red chain running front-to-back on the 2nd layer from the top, the 3rd column from the left: it slides 1 row forward (toward the front wall).
+       [click CL2R4C3]
+  6. Click that same end again - it is now a corner where two red chains meet, so both move at once: one left and one forward (toward the front wall).
+       [click CL2R3C3]
+  7. Click the top end of the 2-long red chain standing upright in the front row (against the front wall), the right edge (2 clicks): it slides 2 layers up (toward you).
+       [click CL4R2C6 x2 (to CL3R2C6)]
+  8. Click the right end of the 2-long red chain lying left-right on the 3rd layer from the bottom, the front row (against the front wall): it slides 1 column right, all the way to the right wall.
+       [click CL4R2C5]
+  9. Click the bottom end of the same red chain: it slides 1 layer down (away from you).
+       [click CL4R2C6]
+ 10. Click the bottom end of the red chain you moved in step 7: it slides 1 layer down (away from you).
+       [click CL2R2C6]
+ 11. Click the front end of the 2-long red chain running front-to-back on the top layer, the right edge: it slides 1 row forward (toward the front wall), all the way to the front wall.
+       [click CL1R3C6]
+ 12. Click the front end of the 2-long red chain running front-to-back on the 3rd layer from the bottom, the 3rd column from the right (2 clicks): it slides 2 rows forward (toward the front wall), all the way to the front wall.
+       [click CL4R4C4 x2 (to CL4R3C4)]
+ 13. Click the bottom end of the red chain you moved in step 6: it slides 1 layer down (away from you).
+       [click CL2R2C3]
+ 14. Click the left end of the 2-long red chain lying left-right on the top layer, the front row (against the front wall): it slides 1 column left.
+       [click CL1R2C4]
+ 15. Click the right end of the red chain you moved in step 13: it slides 1 column right.
+       [click CL3R2C4]
+ 16. Click the top end of the same red chain (2 clicks): it slides 2 layers up (toward you), all the way to the top layer.
+       [click CL3R2C5 x2 (to CL2R2C5)]
+
+Result: WON, 0 bamboo of 0.

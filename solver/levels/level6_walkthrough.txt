@@ -1,0 +1,29 @@
+levels/level6.txt - walkthrough (0 bamboo)
+
+How to read this: you look down from above.  Layers go from the top layer (just under
+the ceiling, nearest you) down to the bottom layer.  The front wall is ahead of you and the empty
+wall is behind you; rows are counted from the front or the back, columns from the left or the
+right.  "Up" is toward you, "forward" is toward the front wall, "back" is toward the empty wall.
+"(6 clicks)" means click the end, then click it again where it moved to, 6 clicks in all.
+A chain slides toward the end you click.  The [...] line under each step gives the exact cells
+(CL<layer>R<row>C<column>; layer 1 = top, row 1 = the front wall) if you need to check one.
+
+PART 1: Spread the red block out until it touches all four lamps, then press check answer
+  1. Click the red block on the 3rd layer from the bottom, the 3rd row from the front, the 3rd column from the right - it is a corner where three red chains meet, so all three move at once: one right, one down (away from you) and one forward (toward the front wall).
+       [click CL4R4C5]
+  2. Click the front end of the 2-long red chain running front-to-back on the 3rd layer from the top, the 3rd column from the left (2 clicks): it slides 2 rows forward (toward the front wall), all the way to the front wall.
+       [click CL3R4C4 x2 (to CL3R3C4)]
+  3. Click the red block on the 3rd layer from the bottom, the 3rd row from the front, the 3rd column from the right - it is a corner where three red chains meet, so all three move at once: one left, one up (toward you) and one back (toward the empty wall).
+       [click CL4R4C5]
+  4. Click the red block on the 3rd layer from the top, the 3rd row from the front, the 3rd column from the right - it is a corner where two red chains meet, so both move at once: one up (toward you) and one forward (toward the front wall).
+       [click CL3R4C5]
+  5. Click the top end of the same red chain: it slides 1 layer up (toward you), all the way to the top layer.
+       [click CL2R4C5]
+  6. Click the right end of the red chain you moved in step 4 (2 clicks): it slides 2 columns right, all the way to the right wall.
+       [click CL3R3C5 x2 (to CL3R3C6)]
+  7. Click the red block on the 3rd layer from the bottom, the 3rd row from the back, the 3rd column from the left - it is a corner where two red chains meet, so both move at once: one left and one back (toward the empty wall).
+       [click CL4R5C4]
+  8. Click the left end of the same red chain: it slides 1 column left, all the way to the left wall.
+       [click CL4R5C3]
+
+Result: WON, 0 bamboo of 0.

@@ -1,0 +1,26 @@
+finding blocks that can never move...
+  dead-block pass: 4 more permanent walls (4 total)
+  4 permanent walls (13s): CL3R9C2, CL5R5C2, CL5R5C5, CL6R6C2
+pricing blockers...
+  chain-reaction prices: 38 of 44 hard blocks now priced
+  73 blockers priced in 28s; 6 still unpriced: CL1R3C3, CL1R3C4, CL3R7C1, CL3R9C4, CL7R2C3, CL7R2C6
+searching red routes...
+  4 relay route(s) found (208426 positions)
+  route 1: est. 71 bamboo, 42 red moves, passes 11 blocked cells: CL1R3C4, CL1R5C4, CL1R6C4, CL3R3C7, CL3R9C4, CL5R5C4, CL5R6C4, CL5R7C4, CL5R8C4, CL6R7C7, CL7R2C6
+  route 2: est. 75 bamboo, 46 red moves, passes 13 blocked cells: CL1R3C4, CL1R5C4, CL1R6C4, CL3R3C7, CL3R9C4, CL4R8C4, CL5R5C4, CL5R6C4, CL5R7C4, CL5R8C4, CL6R7C7, CL6R8C4, CL7R2C6
+  route 3: est. 76 bamboo, 43 red moves, passes 13 blocked cells: CL1R3C4, CL1R5C4, CL1R6C4, CL3R3C7, CL3R9C4, CL5R5C4, CL5R6C4, CL5R7C4, CL5R8C4, CL6R7C7, CL6R8C4, CL7R2C6, CL7R8C4
+  route 4: est. 77 bamboo, 48 red moves, passes 14 blocked cells: CL1R3C4, CL1R5C4, CL1R6C4, CL3R3C7, CL3R9C4, CL5R5C4, CL5R6C4, CL5R7C4, CL5R8C4, CL7R2C6, CL7R3C1, CL7R3C2, CL7R5C1, CL7R8C4
+playing route 1...
+    prep: clear the 2 bn blockers together for 10 bamboo (score 52)
+    red move 5/42  best: bamboo 18, estimated total 54
+    red move 17/42  best: bamboo 37, estimated total 55
+    stuck at red move 18/42 (CL1R4C4): no way to clear it within budget
+  route 1 cannot be cleared within budget
+playing route 2...
+    prep: clear the 2 bn blockers together for 10 bamboo (score 60)
+    red move 5/46  best: bamboo 25, estimated total 59
+    red move 9/46  best: bamboo 23, estimated total 67
+    red move 13/46  best: bamboo 37, estimated total 67
+    red move 17/46  best: bamboo 38, estimated total 64
+  out of time
+NO PLAN FOUND
