@@ -20,12 +20,24 @@ DIRS = [(1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1)]  # 
 COLORS = ['bk', 'bn', 'bl', 'pk', 'l', 'r', 'p', 'o', 'y', 'g', 'w', 'a']   # a = aqua (append new colours at the end)
 CIDX = {c: i for i, c in enumerate(COLORS)}
 RED = CIDX['r']
-TOKEN = re.compile(r'LAMP|SEA|[Bb][KkNnLl]|[Pp][Kk]|[LlRrPpOoYyGgWwAa]|\.|#')
+TOKEN = re.compile(r'LAMP|SEA|WATER|\*(?:[Bb][KkNnLl]|[Pp][Kk]|[LlRrPpOoYyGgWwAa])|[Bb][KkNnLl]|[Pp][Kk]|[LlRrPpOoYyGgWwAa]|\.|#')
 REDTAB = bytes(v if v in ((RED + 1) * 2, (RED + 1) * 2 + 1) else 0 for v in range(256))
 
 
 def enc(color, conc):
     return (color + 1) * 2 + (1 if conc else 0)
+
+
+WATER = 100          # water cell: blocks chains; powder that falls into it becomes concrete there
+POWDER = 64          # concrete powder of colour c = POWDER + 2*c: an obstacle that falls (gravity)
+
+
+def powder(color):
+    return POWDER + 2 * color
+
+
+def is_powder(v):
+    return POWDER <= v < WATER
 
 
 def color_of(v):
@@ -207,7 +219,9 @@ class Level:
                         self.index[p] = len(self.coord)
                         self.coord.append(p)
                         self.names.append(nm)
-                        init.append(0 if t == '.' else enc(CIDX[t.lower()], t[0].isupper()))
+                        init.append(0 if t == '.' else WATER if t == 'WATER' else
+                                    powder(CIDX[t[1:].lower()]) if t[0] == '*' else
+                                    enc(CIDX[t.lower()], t[0].isupper()))
                     self.alias[nm.rstrip('*').upper()] = self.index[p]
                     row.append((c, p, t))
                 rows.append(row)
@@ -233,6 +247,7 @@ class Level:
                                    if (s[0] + d[0], s[1] + d[1], s[2] + d[2]) in self.index) for s in self.lamps]
         self.targets = sorted(set(self.targets).union(*self.lamp_groups)) if self.lamps else self.targets
         self.n = n
+        self.has_powder = any(is_powder(v) for v in self.init)
 
     def cell(self, name):
         k = name.strip().rstrip('*').upper()
@@ -262,6 +277,10 @@ class Level:
                     v = st[self.index[p]]
                     if v == 0:
                         s = ' . '
+                    elif v == WATER:
+                        s = ' ~ '
+                    elif is_powder(v):
+                        s = ('*' + COLORS[(v - POWDER) // 2]).center(3)
                     else:
                         cn = COLORS[color_of(v)]
                         s = (cn[0].upper() + cn[1:] if v & 1 else cn).center(3)
@@ -314,12 +333,38 @@ def click(lv, st, x):
     for t, val in w.items():
         new[t] = val
     click.written = w.keys()       # cells written by this click (for cheap 'what moved where')
+    if lv.has_powder:
+        settle(lv, new)
     return bytes(new)
+
+
+def settle(lv, new):
+    """Gravity for concrete powder, in place: every unsupported powder falls straight down
+    (lowest first, so a stack falls together) until something is under it.  Landing in
+    water: it takes the water's cell and becomes concrete.  Returns the cells that fell."""
+    nb = lv.nb
+    pw = sorted((k for k in range(lv.n) if POWDER <= new[k] < WATER), key=lambda k: lv.coord[k][1])
+    fell = []
+    for k in pw:
+        b = nb[k][3]
+        if b < 0 or (new[b] != 0 and new[b] != WATER):
+            continue
+        v = new[k]; new[k] = 0; p = k
+        while True:
+            b = nb[p][3]
+            if b >= 0 and new[b] == 0:
+                p = b; continue
+            if b >= 0 and new[b] == WATER:
+                p = b; v = enc((v - POWDER) // 2, True)
+            break
+        new[p] = v
+        fell.append((k, p))
+    return fell
 
 
 def bamboo(st, x):
     v = st[x]
-    if v == 0 or v & 1:
+    if v == 0 or v & 1 or v >= POWDER:
         return None
     b = bytearray(st)
     b[x] = v | 1

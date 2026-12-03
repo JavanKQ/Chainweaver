@@ -1,0 +1,2548 @@
+levels/level9_four_lamps.txt - picture walkthrough, seen from above
+99 clicks and 29 bamboo (of 32).
+
+How to read it
+  You look down from above.  Layer 1 is the top layer (nearest you); higher numbers are deeper.
+  In every layer, row 1 is its front row, and blocks are counted from the left end of the row,
+  exactly as you typed the map.  The lamps sit in layer 8 (front, back, left, right) and under
+  the centre of layer 16 (the floor lamp).
+  R r = red concrete / red glass, Y y = yellow, B b = blue, *r *y *b = powder, ~ = water,
+  . = empty, L = lamp.
+  Each picture is the layer BEFORE the step:  @ = the block to click (or to use bamboo on),
+  + = a block ends up here,  - = this block leaves.  A step that crosses layers shows each
+  layer it touches.  "N clicks" means: click the marked end, then keep clicking that same end
+  of the chain as it moves, N clicks in all.
+  A chain moves toward the end you click.  Where two chains end on the same block, one click
+  moves both.  Powder falls by itself as soon as the block under it moves away.
+
+NOTE: this route stops with FRONT, LEFT, RIGHT, BACK lit - not every lamp.
+It is a test that the rules (above all the powder) work in the game the way the solver thinks;
+do not press check answer at the end.
+Things worth watching: whole powder stacks falling together (steps where the text says powder
+falls), and powder turning into concrete only when it lands in water.
+
+Parts
+  Part  1  steps  1- 7  Blue walk: drop the red powder on layer 5 (front, centre) into the water on
+                        layer 10
+  Part  2  steps  8-11  Light the FRONT lamp
+  Part  3  steps 12-17  Drop the red powder on layer 2 (front-left) into the water on layer 4
+  Part  4  steps 18-20  Drop the red powder on layer 6 (left side) into the water on layer 8
+  Part  5  steps 21-27  Drop the 3-powder stack on layers 3-5 (middle): its bottom red lands in
+                        layer 9's water
+  Part  6  steps 28-34  Light the LEFT lamp
+  Part  7  steps 35-41  Drop the blue powder still sitting on layer 7 (left side) into the water on
+                        layer 11
+  Part  8  steps 42-43  Light the BACK lamp
+  Part  9  steps 44-52  Clear the blue glass that blocks the right side
+  Part 10  steps 53-61  Light the RIGHT lamp
+
+==============================================================================
+START - every layer
+==============================================================================
+  Layer 1
+    row  1                        .  .  .  .  .
+    row  2                        .  .  .  .  .
+    row  3                        .  .  .  .  .
+    row  4                        .  .  .  .  .
+    row  5                        .  .  .  .  .
+
+  Layer 2
+    row  1                        .  .  .  .  .
+    row  2                    *r  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  .  R  .  .  .  .
+    row  6                  .  .  .  .  r  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+    row  8                     .  .  .  .  .  .  .
+    row  9                        .  .  .  .  .
+
+  Layer 3
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  r  .  r  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  .  r  .  .  .  .  .
+    row  7               .  .  .  .  .  . *y  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+    row  9               .  .  .  .  .  .  .  .  .  .  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  ~  .  .  .  .  .  . *b  .
+    row  5            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  . *r  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  r  .  .  . *r  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 11               .  .  r  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  B  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  b  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *r  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 7
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  b  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 8
+                                        L
+    row  1                        .  .  .  .  .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  b  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+
+  Layer 9
+    row  1                              .
+    row  2                        .  .  r  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  ~  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  .  ~  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      r  .  r  .  .  .  .  .  .  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12            r  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 11
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            r  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            .  r  .  .  b  .  .  .  .  .  b  .  .
+    row 10            .  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 11               .  .  B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+  Layer 12
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  Y  .  .  .  .  .
+    row  4               .  .  .  y  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  y  .  .  .  .  b  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  y  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+
+  Layer 13
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  ~  .
+    row  4               .  .  .  .  .  .  .  .  .  b  .
+    row  5               .  .  .  .  .  y  .  .  .  .  .
+    row  6               .  .  y  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  y  ~  .  .  .  .
+    row  8               .  .  .  .  y  .  .  .  .  R  .
+    row  9               .  .  .  .  .  .  .  .  R  ~  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+
+  Layer 14
+    row  1                        .  .  .  .  .
+    row  2                     y  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  .  B  .  .  b  .
+    row  6                  .  .  .  .  .  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+    row  8                     .  .  .  .  .  .  .
+    row  9                        .  .  .  .  .
+
+  Layer 15
+    row  1                        .  .  .  .  .
+    row  2                        .  .  y  .  .
+    row  3                        .  y  .  .  .
+    row  4                        .  .  .  .  .
+    row  5                        .  .  .  .  .
+
+  Layer 16
+    row  1                              .
+    row  2                              .
+    row  3                        .  .  Y  .  .
+    row  4                              .
+    row  5                              .
+
+==============================================================================
+PART 1: Blue walk: drop the red powder on layer 5 (front, centre) into the water on layer 10
+==============================================================================
+STEP 1  (layer 8, row 9, 8th block from the left, bamboo)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete.
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  . @b  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+
+STEP 2  (layer 8, row 8, 8th block from the left, 1 click)
+  Click the blue block marked @.
+  The blue pair moves 1 forward (toward the front).
+  Layer 8  (rows 5-11 of 17)
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  . +B  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  . @B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  . -B  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+
+STEP 3  (layer 7, row 7, 7th block from the left, bamboo + 1 click)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair moves 1 up (toward you).
+  Layer 6  (rows 5-9 of 17)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  . +B  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  b  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 5-9 of 17)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  . @b  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 5-9 of 17)
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  . -B  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+
+STEP 4  (layer 6, row 8, 7th block from the left, bamboo)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete.
+  Layer 6  (rows 6-10 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  B  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  . @b  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+
+STEP 5  (layer 6, row 7, 7th block from the left, 1 click)
+  Click the blue block marked @.
+  2 blue chains end on this block, so one click moves them all: one up (toward you), one forward
+    (toward the front).
+  Layer 5  (rows 2-8 of 13)
+    row  2               .  .  .  .  . *r  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  r  .  .  . *r  .  .
+    row  5            .  .  .  .  . +B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+  Layer 6  (rows 4-10 of 17)
+    row  4               .  .  .  .  .  B  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  . +B  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  . @B  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  . -B  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+  Layer 7  (rows 4-10 of 17)
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  . -B  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 6  (layer 6, row 6, 6th block from the left, 2 clicks)
+  Click the blue block marked @.
+  The blue pair walks forward (toward the front): keep clicking its front end as it moves, 2 clicks
+    in all.
+  Layer 6  (rows 2-9 of 17)
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  . +B  B  .  .  .  .  .
+    row  5            .  .  .  .  . +B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  . @B  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  . -B  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 7  (layer 6, row 4, 5th block from the left, 1 click)
+  Click the blue block marked @.
+  2 blue chains end on this block, so one click moves them all: one left, one forward (toward the
+    front).
+  The red powder on layer 5 falls into the water on layer 10 and turns into red concrete.
+  Layer 5  (rows 1-5 of 13)
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  . -*  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  r  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+  Layer 6  (rows 1-7 of 17)
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  . +B  .  .  .  .  .
+    row  4               .  .  . +B @B -B  .  .  .  .  .
+    row  5            .  .  .  .  . -B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 1-7 of 17)
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  . +R  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 1.  Lamps lit: none.  Bamboo used so far: 3 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  r  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 11               .  .  r  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *r  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  .  .  .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  .  R  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      r  .  r  .  .  .  .  .  .  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12            r  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+==============================================================================
+PART 2: Light the FRONT lamp
+==============================================================================
+STEP 8  (layer 10, row 3, 5th block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 forward (toward the front).
+  Layer 10  (rows 1-6 of 17)
+    row  1                              .
+    row  2                        .  . +R  .  .
+    row  3                  .  .  .  . @r  .  .  .  .
+    row  4               .  .  .  .  . -R  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+
+STEP 9  (layer 9, row 2, 3rd block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 up (toward you).
+  Layer 8  (rows 1-4 of 17)
+                                        L
+    row  1                        .  .  .  .  .
+    row  2                        .  . +R  .  .
+    row  3                  .  .  .  .  r  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+  Layer 9  (rows 1-4 of 17)
+    row  1                              .
+    row  2                        .  . @r  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 1-4 of 17)
+    row  1                              .
+    row  2                        .  . -R  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 10  (layer 8, row 3, 5th block from the left, bamboo)
+  Use bamboo on the red glass marked @ - it turns into red concrete.
+  Layer 8  (rows 1-5 of 17)
+    row  1                        .  .  .  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  . @r  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+
+STEP 11  (layer 8, row 2, 3rd block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one up (toward you), one forward
+    (toward the front).
+  ** The FRONT lamp is lit now. **
+  Layer 7  (rows 1-5 of 17)
+    row  1                              .
+    row  2                        .  . +R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 1-5 of 17)
+                                        L
+    row  1                        .  . +R  .  .
+    row  2                        .  . @R  .  .
+    row  3                  .  .  .  . -R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+  Layer 9  (rows 1-5 of 17)
+    row  1                              .
+    row  2                        .  . -R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 2.  Lamps lit: FRONT.  Bamboo used so far: 6 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  ~  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      r  .  r  .  .  .  .  .  .  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12            r  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+==============================================================================
+PART 3: Drop the red powder on layer 2 (front-left) into the water on layer 4
+==============================================================================
+STEP 12  (layer 4, row 7, 7th block from the left, 2 clicks)
+  Click the red block marked @.
+  The red 3-long chain walks down (one layer deeper): keep clicking its bottom end as it moves, 2
+    clicks in all.
+  Layer 2  (rows 3-7 of 9)
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  . -R  .  .  .  .
+    row  6                  .  .  .  .  r  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+  Layer 3  (rows 4-8 of 11)
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  . -r  .  .  .  .  .
+    row  7               .  .  .  .  .  . *y  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+  Layer 4  (rows 5-9 of 13)
+    row  5            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r @R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 5  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  . +r  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 6  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . +R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 13  (layer 6, row 8, 8th block from the left, bamboo + 2 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks forward (toward the front): keep clicking its front end as it moves, 2 clicks
+    in all.
+  Layer 6  (rows 4-11 of 17)
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  . +R  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  . +R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  . @r  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . -R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 14  (layer 5, row 4, 7th block from the left, bamboo + 2 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks up (toward you): keep clicking its top end as it moves, 2 clicks in all.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  r  .  r +R  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+  Layer 4  (rows 2-6 of 13)
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  ~  .  . +R  .  .  . *b  .
+    row  5            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 5  (rows 2-6 of 13)
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  . @r  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 6  (rows 4-8 of 17)
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  . -R  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 15  (layer 3, row 3, 5th block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 left.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  r +R @r -R  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 16  (layer 3, row 3, 3rd block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 left.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               . +R @r -R  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 17  (layer 3, row 3, 2nd block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 left.
+  The red powder on layer 2 falls into the water on layer 4 and turns into red concrete.
+  Layer 2  (rows 1-4 of 9)
+    row  1                        .  .  .  .  .
+    row  2                    -*  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3              +R @R -R  .  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+  Layer 4  (rows 2-6 of 13)
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  . +R  .  .  R  .  .  . *b  .
+    row  5            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 3.  Lamps lit: FRONT.  Bamboo used so far: 10 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 2
+    row  1                        .  .  .  .  .
+    row  2                     .  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  .  .  .  .  .  .
+    row  6                  .  .  .  .  r  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+    row  8                     .  .  .  .  .  .  .
+    row  9                        .  .  .  .  .
+  Layer 3
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               R  R  .  .  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  . *y  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+    row  9               .  .  .  .  .  .  .  .  .  .  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  R  .  .  R  .  .  . *b  .
+    row  5            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  r  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 11               .  .  r  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *r  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+==============================================================================
+PART 4: Drop the red powder on layer 6 (left side) into the water on layer 8
+==============================================================================
+STEP 18  (layer 4, row 5, 4th block from the left, 6 clicks)
+  Click the red block marked @.
+  The red pair walks back (away from the front): keep clicking its back end as it moves, 6 clicks in
+    all.
+  Layer 4  (rows 2-13 of 13)
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  . -R  .  .  R  .  .  . *b  .
+    row  5            .  .  . @R  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  . +R  .  .  .  .  .  .  .  .
+    row 11               .  . +R  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+
+STEP 19  (layer 5, row 11, 3rd block from the left, bamboo + 2 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks down (one layer deeper): keep clicking its bottom end as it moves, 2 clicks in
+    all.
+  Layer 4  (rows 9-13 of 13)
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  . -R  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+  Layer 5  (rows 9-13 of 13)
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 11               .  . @r  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6  (rows 11-15 of 17)
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *r  .  .  .  .  .  .  .  .  .
+    row 13            .  .  . +R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 11-15 of 17)
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  . +R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+
+STEP 20  (layer 7, row 13, 4th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 back (away from the front).
+  The blue powder on layer 5 falls and stops on layer 7 (still powder: it is resting on the block
+    under it).
+  The red powder on layer 6 falls into the water on layer 8 and turns into red concrete.
+  Layer 5  (rows 8-13 of 13)
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  . -*  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6  (rows 10-16 of 17)
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . -*  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+  Layer 7  (rows 10-16 of 17)
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . +*  .  .  .  .  .  .  .  .  .
+    row 13            .  .  . @R  .  .  .  .  .  .  .  .  .
+    row 14               .  . +R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+  Layer 8  (rows 10-16 of 17)
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  . +R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 4.  Lamps lit: FRONT.  Bamboo used so far: 11 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  R  .  .  . *b  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  r  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+
+==============================================================================
+PART 5: Drop the 3-powder stack on layers 3-5 (middle): its bottom red lands in layer 9's water
+==============================================================================
+STEP 21  (layer 3, row 3, 2nd block from the left, 2 clicks)
+  Click the red block marked @.
+  The red pair walks right: keep clicking its right end as it moves, 2 clicks in all.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3              -R @R +R +R  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 22  (layer 3, row 3, 5th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 right.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  R -R @R +R  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 23  (layer 4, row 4, 6th block from the left, 2 clicks)
+  Click the red block marked @.
+  The red pair walks down (one layer deeper): keep clicking its bottom end as it moves, 2 clicks in
+    all.
+  Layer 3  (rows 1-5 of 11)
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  R  .  R -R  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+  Layer 4  (rows 2-6 of 13)
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  . @R  .  .  . *b  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 5  (rows 2-6 of 13)
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  . +R  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 6  (rows 4-8 of 17)
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  . +R  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 24  (layer 6, row 7, 8th block from the left, 2 clicks)
+  Click the red block marked @.
+  The red pair walks back (away from the front): keep clicking its back end as it moves, 2 clicks in
+    all.
+  Layer 6  (rows 4-11 of 17)
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  . -R  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  . @R  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  . +R  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . +R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 25  (layer 5, row 7, 7th block from the left, bamboo)
+  Use bamboo on the red glass marked @ - it turns into red concrete.
+  Layer 5  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  . @r  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 26  (layer 6, row 9, 9th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one down (one layer deeper), one back
+    (away from the front).
+  Layer 5  (rows 4-10 of 13)
+    row  4            .  .  .  .  .  .  R  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  . -R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . *r  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 6  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  . -R  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . @R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  . +R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b +R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *b  .  .  .  .  .  .  .  .  .
+
+STEP 27  (layer 6, row 10, 8th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one left, one back (away from the
+    front).
+  The yellow powder on layer 3 falls and stops on layer 7 (still powder: it is resting on the block
+    under it).
+  The red powder on layer 4 falls and stops on layer 8 (still powder: it is resting on the block
+    under it).
+  The red powder on layer 5 falls into the water on layer 9 and turns into red concrete.
+  Layer 3  (rows 4-10 of 11)
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  . -*  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+    row  9               .  .  .  .  .  .  .  .  .  .  .
+    row 10                  .  .  .  .  .  .  .  .  .
+  Layer 4  (rows 5-11 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  . -*  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+  Layer 5  (rows 5-11 of 13)
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . -*  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+  Layer 6  (rows 7-13 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . -R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  . +R @R -R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  . +R  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 7-13 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . +*  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 7-13 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . +*  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+  Layer 9  (rows 7-13 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  . +R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 5.  Lamps lit: FRONT.  Bamboo used so far: 12 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 3
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  R  .  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  .  .  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+    row  9               .  .  .  .  .  .  .  .  .  .  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  . *b  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r  .  .  .  r  R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  R  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  R  R  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  R  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+==============================================================================
+PART 6: Light the LEFT lamp
+==============================================================================
+STEP 28  (layer 6, row 10, 8th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one right, one forward (toward the
+    front).
+  Layer 6  (rows 7-13 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . +R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  . -R @R +R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  . -R  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+
+STEP 29  (layer 7, row 9, 9th block from the left, 2 clicks)
+  Click the red block marked @.
+  The red pair walks down (one layer deeper): keep clicking its bottom end as it moves, 2 clicks in
+    all.
+  Layer 6  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . -R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b @R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  . +R  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . +R  r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 30  (layer 9, row 9, 10th block from the left, bamboo)
+  Use bamboo on the red glass marked @ - it turns into red concrete.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  R @r  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 31  (layer 9, row 9, 9th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one left, one down (one layer
+    deeper).
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  .  .  .  .  .  .  .  . -R  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  . +R @R -R  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      r  .  r  .  .  .  .  . +R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+
+STEP 32  (layer 9, row 9, 8th block from the left, 7 clicks)
+  Click the red block marked @.
+  The red pair walks left: keep clicking its left end as it moves, 7 clicks in all.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9     +R +R  .  .  .  .  . @R -R  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 33  (layer 10, row 9, 1st block from the left, bamboo)
+  Use bamboo on the red glass marked @ - it turns into red concrete.
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9     @r  .  r  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+
+STEP 34  (layer 9, row 9, 1st block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 up (toward you).
+  ** The LEFT lamp is lit now. **
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L +R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9     @R  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9     -R  .  r  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+
+------------------------------------------------------------------------------
+END OF PART 6.  Lamps lit: FRONT, LEFT.  Bamboo used so far: 14 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . *b  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  r  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      R  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  r  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12            r  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+==============================================================================
+PART 7: Drop the blue powder still sitting on layer 7 (left side) into the water on layer 11
+==============================================================================
+STEP 35  (layer 9, row 9, 2nd block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 right.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9     -R @R +R  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 36  (layer 10, row 9, 3rd block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 down (one layer deeper).
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R -R  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  . @r  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+  Layer 11  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7           +R  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            r  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            .  r  .  .  b  .  .  .  .  .  b  .  .
+
+STEP 37  (layer 11, row 8, 1st block from the left, bamboo + 2 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks back (away from the front): keep clicking its back end as it moves, 2 clicks in
+    all.
+  Layer 11  (rows 5-12 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7           -R  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8           @r  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9           +R  r  .  .  b  .  .  .  .  .  b  .  .
+    row 10           +R  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 11               .  .  B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 38  (layer 10, row 12, 1st block from the left, bamboo + 2 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks up (toward you): keep clicking its top end as it moves, 2 clicks in all.
+  Layer 8  (rows 10-14 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12           +R  r  .  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+  Layer 9  (rows 10-14 of 17)
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12           +R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 10-14 of 17)
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12           @r  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+  Layer 11  (rows 8-12 of 13)
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  b  .  .  .  .  .  b  .  .
+    row 10           -R  r  .  ~  .  .  .  .  .  .  .  .  .
+    row 11               .  .  B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 39  (layer 8, row 12, 2nd block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 right.
+  Layer 8  (rows 10-14 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12           -R @r +R  R  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 40  (layer 8, row 12, 4th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 right.
+  Layer 8  (rows 10-14 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R -R @R +R  .  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 41  (layer 8, row 12, 5th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 right.
+  The blue powder on layer 7 falls into the water on layer 11 and turns into blue concrete.
+  Layer 7  (rows 10-14 of 17)
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  . -*  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+  Layer 8  (rows 10-14 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R  . -R @R +R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+  Layer 11  (rows 8-12 of 13)
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  b  .  .  .  .  .  b  .  .
+    row 10            .  r  . +B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 7.  Lamps lit: FRONT, LEFT.  Bamboo used so far: 18 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R  .  .  R  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  .  .  .
+    row 17                        .  r  .  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  b  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 11
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  b  .  .  .  .  .  b  .  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+==============================================================================
+PART 8: Light the BACK lamp
+==============================================================================
+STEP 42  (layer 8, row 12, 6th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 right.
+  Layer 8  (rows 10-14 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R  .  . -R @R +R  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 43  (layer 8, row 13, 7th block from the left, bamboo + 4 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks back (away from the front): keep clicking its back end as it moves, 4 clicks in
+    all.
+  ** The BACK lamp is lit now. **
+  Layer 8  (rows 10-17 of 17)
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R  .  .  .  R -R  .  .  .  .  .  .
+    row 13            .  .  .  B  .  . @r  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  . +R  .  .
+    row 17                        .  r +R  .  .
+                                        L
+
+------------------------------------------------------------------------------
+END OF PART 8.  Lamps lit: FRONT, LEFT, BACK.  Bamboo used so far: 19 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  b  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  R  .  .
+    row 17                        .  r  R  .  .
+                                        L
+
+==============================================================================
+PART 9: Clear the blue glass that blocks the right side
+==============================================================================
+STEP 44  (layer 11, row 10, 4th block from the left, 1 click)
+  Click the blue block marked @.
+  The blue pair moves 1 forward (toward the front).
+  Layer 11  (rows 7-13 of 13)
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  . +B  b  .  .  .  .  .  b  .  .
+    row 10            .  r  . @B  .  .  .  .  .  .  .  .  .
+    row 11               .  . -B  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+STEP 45  (layer 11, row 9, 5th block from the left, bamboo + 5 clicks)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair walks right: keep clicking its right end as it moves, 5 clicks in all.
+  Layer 11  (rows 7-11 of 13)
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  . -B @b  .  .  . +B +B  b  .  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 46  (layer 11, row 9, 11th block from the left, bamboo + 2 clicks)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair walks right: keep clicking its right end as it moves, 2 clicks in all.
+  Layer 11  (rows 7-11 of 13)
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B -B @b +B +B
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 47  (layer 10, row 11, 14th block from the left, bamboo + 2 clicks)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair walks up (toward you): keep clicking its top end as it moves, 2 clicks in all.
+  Layer 8  (rows 9-13 of 17)
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  . +B  b  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+  Layer 9  (rows 9-13 of 17)
+    row  9      .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .  b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  . +B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 10  (rows 9-13 of 17)
+    row  9      .  .  R  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  . @b  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+  Layer 11  (rows 7-11 of 13)
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B  .  .  B -B
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+
+STEP 48  (layer 8, row 11, 16th block from the left, bamboo + 1 click)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair moves 1 right.
+  Layer 8  (rows 9-13 of 17)
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  . -B @b +B
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+
+STEP 49  (layer 8, row 10, 17th block from the left, bamboo + 1 click)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete. Then click it.
+  The blue pair moves 1 forward (toward the front).
+  Layer 8  (rows 7-13 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  .
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  . +B  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  . @b
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B -B
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+
+STEP 50  (layer 9, row 9, 17th block from the left, bamboo)
+  Use bamboo on the blue glass marked @ - it turns into blue concrete.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  . @b
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+
+STEP 51  (layer 8, row 9, 17th block from the left, 1 click)
+  Click the blue block marked @.
+  2 blue chains end on this block, so one click moves them all: one up (toward you), one forward
+    (toward the front).
+  Layer 7  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  . +B
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  . +B
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  . @B  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  . -B
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+  Layer 9  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  . -B
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+
+STEP 52  (layer 7, row 9, 17th block from the left, 1 click)
+  Click the blue block marked @.
+  The blue pair moves 1 up (toward you).
+  Layer 6  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . +B
+    row 10         .  .  .  .  .  .  .  R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 7  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  . @B
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  . -B  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+
+------------------------------------------------------------------------------
+END OF PART 9.  Lamps lit: FRONT, LEFT, BACK.  Bamboo used so far: 25 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  .  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  R  .  .
+    row 17                        .  r  R  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 11
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  ~  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B  .  .  B  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+==============================================================================
+PART 10: Light the RIGHT lamp
+==============================================================================
+STEP 53  (layer 4, row 7, 6th block from the left, bamboo + 3 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks left: keep clicking its left end as it moves, 3 clicks in all.
+  Layer 4  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  r +R +R  . @r -R  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 54  (layer 4, row 7, 2nd block from the left, bamboo + 1 click)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair moves 1 left.
+  Layer 4  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7           +R @r -R  R  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 55  (layer 5, row 7, 1st block from the left, bamboo + 4 clicks)
+  Use bamboo on the red glass marked @ - it turns into red concrete. Then click it.
+  The red pair walks down (one layer deeper): keep clicking its bottom end as it moves, 4 clicks in
+    all.
+  Layer 4  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7           -R  R  .  R  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 5  (rows 5-9 of 13)
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7           @r  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  . +R  .  .  .  .  .  .  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  R +R  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+
+STEP 56  (layer 9, row 9, 3rd block from the left, 6 clicks)
+  Click the red block marked @.
+  The red pair walks right: keep clicking its right end as it moves, 6 clicks in all.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      . -R @R  .  .  .  . +R +R  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+
+STEP 57  (layer 9, row 9, 9th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one right, one up (toward you).
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  R  .  .  .  .  . +R  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . *r  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  . -R @R +R  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  . -R  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 58  (layer 9, row 9, 10th block from the left, 1 click)
+  Click the red block marked @.
+  2 red chains end on this block, so one click moves them all: one right, one forward (toward the
+    front).
+  The yellow powder on layer 7 falls and stops on layer 10 (still powder: it is resting on the block
+    under it).
+  The red powder on layer 8 falls into the water on layer 11 and turns into red concrete.
+  Layer 7  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  . -*  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+  Layer 8  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  R  .  .  .  .  .  R  .  r  .  .  .  .  .  .  L
+    row 10      r  .  .  .  .  .  .  .  . -*  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+  Layer 9  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  . +R  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  . -R @R +R  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . -R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+  Layer 10  (rows 6-12 of 17)
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  r
+    row 10         .  .  .  .  .  .  .  . +*  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+  Layer 11  (rows 4-10 of 13)
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  . +R  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B  .  .  B  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+
+STEP 59  (layer 9, row 9, 11th block from the left, 6 clicks)
+  Click the red block marked @.
+  The red pair walks right: keep clicking its right end as it moves, 6 clicks in all.
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  . -R @R  .  .  .  . +R +R
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+
+STEP 60  (layer 10, row 9, 17th block from the left, bamboo)
+  Use bamboo on the red glass marked @ - it turns into red concrete.
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  .  .  .  .  .  .  .  . @r
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+STEP 61  (layer 9, row 9, 17th block from the left, 1 click)
+  Click the red block marked @.
+  The red pair moves 1 up (toward you).
+  ** The RIGHT lamp is lit now. **
+  Layer 8  (rows 7-11 of 17)
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  R  .  .  .  .  .  R  .  r  .  .  .  .  . +R  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+  Layer 9  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  R @R
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+  Layer 10  (rows 7-11 of 17)
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  .  .  .  .  .  .  .  . -R
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+------------------------------------------------------------------------------
+END OF PART 10.  Lamps lit: FRONT, LEFT, RIGHT, BACK.  Bamboo used so far: 29 of 32.
+Check - the layers this part changed should now look like this:
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  . *b  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  R  .  R  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  R  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  R  .  .  .  .  .  R  .  r  .  .  .  .  .  R  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  R  .  .
+    row 17                        .  r  R  .  .
+                                        L
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  R  R
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+  Layer 11
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  R  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B  .  .  B  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+==============================================================================
+FINISH - every layer
+==============================================================================
+  Layer 1
+    row  1                        .  .  .  .  .
+    row  2                        .  .  .  .  .
+    row  3                        .  .  .  .  .
+    row  4                        .  .  .  .  .
+    row  5                        .  .  .  .  .
+
+  Layer 2
+    row  1                        .  .  .  .  .
+    row  2                     .  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  .  .  .  .  .  .
+    row  6                  .  .  .  .  r  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+    row  8                     .  .  .  .  .  .  .
+    row  9                        .  .  .  .  .
+
+  Layer 3
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  R  .  R  .  .  .  . *b  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5               .  .  .  .  .  .  .  .  .  .  .
+    row  6               .  .  .  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  .  .  .  .  .  .
+    row  8               .  .  .  .  .  .  .  .  .  .  .
+    row  9               .  .  .  .  .  .  .  .  .  .  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+
+  Layer 4
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  . *b  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  R  .  R  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  r  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  R  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+
+  Layer 5
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  R  .  .  . *r  .  .
+    row  5            .  .  .  .  .  B  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+  Layer 6
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  B  .  .  .  .  .
+    row  4               .  .  .  B  B  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  R  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  R  R  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 7
+    row  1                              .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 13            .  .  .  R  .  .  .  .  .  .  .  .  .
+    row 14               .  .  R  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 8
+                                        L
+    row  1                        .  .  R  .  .
+    row  2                        .  .  R  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7      .  .  .  .  .  .  .  .  B  .  .  .  .  .  .  b  .
+    row  8      .  .  .  .  .  .  .  B  .  .  .  .  .  .  .  .  B
+    row  9   L  R  .  R  .  .  .  .  .  R  .  r  .  .  .  .  .  R  L
+    row 10      r  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11      .  .  .  .  .  .  b  .  .  .  .  .  .  .  .  B  .
+    row 12            .  R  .  .  .  R  .  .  .  .  .  .  .
+    row 13            .  .  .  B  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        r  .  R  .  .
+    row 17                        .  r  R  .  .
+                                        L
+
+  Layer 9
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  b  .  .  .
+    row  8         .  .  .  .  .  .  .  .  R  .  .  .  .  .  .
+    row  9      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  R  R
+    row 10         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  B  .
+    row 12            R  .  .  .  .  .  .  .  .  . *r  .  .
+    row 13            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 10
+    row  1                              .
+    row  2                        .  .  .  .  .
+    row  3                  .  .  .  .  R  .  .  .  .
+    row  4               .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  ~  .  .
+    row  7         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9      .  .  R  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10         .  .  .  .  .  .  .  . *y  .  .  .  .  .  .
+    row 11         .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 12            .  .  .  .  .  .  .  .  .  b  Y  .  .
+    row 13            .  .  .  .  .  .  y  .  .  .  .  .  .
+    row 14               .  .  .  .  .  .  .  .  .  .  .
+    row 15                  .  .  .  .  .  .  .  .  .
+    row 16                        .  .  .  .  .
+    row 17                              .
+
+  Layer 11
+    row  1                     .  .  .  .  .  .  .
+    row  2               .  .  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  .  .
+    row  4            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  y  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  8            .  .  .  .  .  .  .  R  .  .  .  .  .
+    row  9            R  r  .  .  .  .  .  .  B  .  .  B  .
+    row 10            .  r  .  B  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  .  .  .  .  .  .  .
+    row 12               .  .  .  .  .  .  .  .  .  .  .
+    row 13                     .  .  .  .  .  .  .
+
+  Layer 12
+    row  1                        .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  Y  .  .  .  .  .
+    row  4               .  .  .  y  .  .  .  .  .  .  .
+    row  5            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  6            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  7            .  .  .  .  .  y  .  .  .  .  b  .  .
+    row  8            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row  9            .  .  .  .  .  .  .  .  .  .  .  .  .
+    row 10               .  .  .  .  .  .  .  .  .  .  .
+    row 11               .  .  .  .  y  .  .  .  .  .  .
+    row 12                  .  .  .  .  .  .  .  .  .
+    row 13                        .  .  .  .  .
+
+  Layer 13
+    row  1                     .  .  .  .  .  .  .
+    row  2                  .  .  .  .  .  .  .  .  .
+    row  3               .  .  .  .  .  .  .  .  .  ~  .
+    row  4               .  .  .  .  .  .  .  .  .  b  .
+    row  5               .  .  .  .  .  y  .  .  .  .  .
+    row  6               .  .  y  .  .  .  .  .  .  .  .
+    row  7               .  .  .  .  .  y  ~  .  .  .  .
+    row  8               .  .  .  .  y  .  .  .  .  R  .
+    row  9               .  .  .  .  .  .  .  .  R  ~  .
+    row 10                  .  .  .  .  .  .  .  .  .
+    row 11                     .  .  .  .  .  .  .
+
+  Layer 14
+    row  1                        .  .  .  .  .
+    row  2                     y  .  .  .  .  .  .
+    row  3                  .  .  .  .  .  .  .  .  .
+    row  4                  .  .  .  .  .  .  .  .  .
+    row  5                  .  .  .  .  B  .  .  b  .
+    row  6                  .  .  .  .  .  .  .  .  .
+    row  7                  .  .  .  .  .  .  .  .  .
+    row  8                     .  .  .  .  .  .  .
+    row  9                        .  .  .  .  .
+
+  Layer 15
+    row  1                        .  .  .  .  .
+    row  2                        .  .  y  .  .
+    row  3                        .  y  .  .  .
+    row  4                        .  .  .  .  .
+    row  5                        .  .  .  .  .
+
+  Layer 16
+    row  1                              .
+    row  2                              .
+    row  3                        .  .  Y  .  .
+    row  4                              .
+    row  5                              .
+
+Lamps lit: FRONT, LEFT, RIGHT, BACK.  (Not every lamp yet - do not press check answer.)

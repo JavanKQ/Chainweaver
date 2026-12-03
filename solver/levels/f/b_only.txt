@@ -1,0 +1,11 @@
+== Blue walk: drop the red powder on layer 5 (front, centre) into the water on layer 10
+b HL8R10C8
+c HL8R9C8
+b HL7R8C8
+c HL7R8C8
+b HL6R9C8
+c HL6R8C8
+c HL6R7C8
+c HL6R6C8
+c HL6R5C8
+== Light the FRONT lamp

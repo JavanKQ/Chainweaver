@@ -101,7 +101,51 @@ looking down (front wall ahead, empty wall behind).  Level 7 and 8 were found wi
 number of reds in each parity class never changes - check that first; it often pins down
 exactly which cells must end red.
 
-## Next: level 9, "The Heart" (not started - waiting for the layout)
+## Level 9, "The Heart" (in progress)
+
+Layout: `levels/level9.txt` (cells `HL{layer}R{filerow}C{col}`).
+- `levels/level9_four_lamps.txt` lights front, left, back and right (128 actions, 29 bamboo) but
+  not the floor.  Played in-game; it confirmed the powder rules.
+- `levels/f/r2.txt` (new route) lights front, left and floor in 156 actions and 25 bamboo.
+  Right and back don't fit in the remaining 7 bamboo from there; see the notes below.
+- `levels/f/s4.txt` (best so far) lights front, right, left and floor in 192 actions and 31
+  bamboo.  It is `rt.txt` (front + right + floor blue, 23), then the L9 pair walks back west for
+  the left pop-up (`s3.txt`, 24), then r2's D3, yellow and floor-red steps.  The back is still
+  missing: from s4 no back lamp with 1 bamboo, and none with 3 in layers 7-9 either (the reds left
+  there can't move).
+- Bamboo in s4: front 6, right 6 (blocker 4, extra C3 1, pop-up 1), left 1, floor 15 (C-stack
+  blue 8, D3 3, yellow 4), shared opening 3.  The back needs material reserved earlier, for
+  example the left lamp's leftover L9 pair (the old route's back, 5 bamboo), which D3 also uses.
+- `levels/f/p3x.txt`: p3 without its C-stack section still lights the front, at 9 bamboo; that
+  4-bamboo section only serves the floor blue.
+
+Tools, all memory-capped (`--mem`):
+- `heart_nb.py` exact search by bamboo, `heart_nb2.py` the same with compact states (about 10x
+  more states), `heart_iw.py` novelty search (IW(1)/IW(2)), `heart_best.py` best-first; all take
+  a plan prefix, a goal and a box `L a-b,R a-b,C a-b` (R = file row).  `heart_nb2.py` also takes
+  a union of boxes joined by `+`, and a single number means one layer/row/column, for example
+  `L8,R10,C9-17+L6-12,R6-14,C7-13`.
+
+Route notes (typed rows):
+- The left lamp pop-up (L9 row-9 pair at (9,1),(9,2) plus bamboo on L10 r(9,1)) costs 1 bamboo
+  and leaves the pair in place for later use.
+- Right lamp: either clear L9 bl(9,17) and pop up through L10 r(9,17), or get a red to L8 (9,10)
+  or (9,12) and bamboo L8 r(9,11), then walk east.  Capped exact searches from `qt.txt` and
+  `r2.txt` found no way with 4 or fewer bamboo using the reds near the centre.
+- Right lamp with no blue: a red pair in L10's row-9 corridor at (9,15),(9,16), with the L9 pair
+  walking east above it, gives L8 (9,15),(9,16) by two pop-ups (click L9 (9,14), (9,15), (9,16));
+  then click L8 (9,16) to light the lamp.  Checked in `cw.py` with hand-placed reds.  The hard
+  part is building that L10 pair: pop-ups and pop-downs only move a red between L8 and L10 in
+  the same column, so two reds in adjacent columns have to come from elsewhere.
+- Back lamp: a red at L8 (12,9) or (14,9) plus bamboo on L8 r(13,9), then walk south.  No way
+  with 3 or fewer bamboo from `r2.txt` in layers 4-9.
+- `heart_shorten.py LEVEL PLAN GOALCELLS OUT` shortens a plan that only lights some lamps,
+  keeping its `== Title` parts.
+- `heart_walkthrough.py LEVEL PLAN OUT` writes the picture walkthrough seen from above, with
+  per-layer row numbers as the player typed the map
+  (`levels/level9_four_lamps_walkthrough.txt`).
+
+### Powder rules (level 9)
 
 3D but oddly shaped, large, 5 redstone lamps, **32 bamboo**.  New mechanic, concrete powder (all
 colours), as agreed with the player:
@@ -110,8 +154,7 @@ colours), as agreed with the player:
 - Falling into a water cell: it takes that cell, becomes concrete there, and the water is used up.
 - Before it falls, powder is a fixed obstacle: nothing can click it or move into it.  After it
   becomes concrete it behaves like normal concrete.
-- Taking support out from under a stack: the player can drop only the bottom powder by
-  clicking the block straight back, or let the whole stack fall.  Model both.
+- A whole stack of powder falls together when its support moves away.
+- Water is an obstacle for chains; only falling powder can enter it.
 - Nothing else has gravity.
-- Still to ask if it matters: can chains slide into water?  Does powder that passes next to
-  water (not into it) harden?
+- The four-lamp walkthrough is meant to check these rules in the game.
